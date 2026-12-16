@@ -26,7 +26,7 @@
     "links": {
       "$type": "Links, Wabbajack.Lib",
       "image": "https://raw.githubusercontent.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/main/DIQWabbaBanner.png",
-      "readme": "https://codeberg.org/BaldursGoonsack/Difficulty-Immersion-Quality/wiki/00-Home",
+      "readme": "",
       "download": "https://authored-files.wabbajack.org/DIQ150plswork.wabbajack_cfde9691-43ce-4724-97ed-9536ef343087",
       "machineURL": "DIQ",
       "discordURL": "https://discord.gg/baldursgoonsacks",
