@@ -17,8 +17,7 @@
       "Survival",
       "Multiplayer",
       "Steam",
-      "GOG",
-      "NSFW"
+      "GOG"
     ],
     "nsfw": false,
     "image_contains_title": true,
@@ -27,7 +26,7 @@
       "$type": "Links, Wabbajack.Lib",
       "image": "https://raw.githubusercontent.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/main/DIQWabbaBanner.png",
       "readme": "https://codeberg.org/BaldursGoonsack/Difficulty-Immersion-Quality/wiki/03-Wabbajack",
-      "download": "https://authored-files.wabbajack.org/DIQ150plswork.wabbajack_cfde9691-43ce-4724-97ed-9536ef343087",
+      "download": "PASTE_NEW_CDN_LINK_HERE",
       "machineURL": "DIQ",
       "discordURL": "https://discord.gg/baldursgoonsacks",
       "websiteURL": "https://codeberg.org/BaldursGoonsack/Difficulty-Immersion-Quality/wiki/00-Home"
