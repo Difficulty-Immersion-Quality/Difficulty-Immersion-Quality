@@ -20,7 +20,7 @@
       "GOG",
       "NSFW"
     ],
-    "nsfw": true,
+    "nsfw": false,
     "image_contains_title": true,
     "force_down": false,
     "links": {
@@ -34,13 +34,14 @@
     },
     "download_metadata": {
       "$type": "DownloadMetadata, Wabbajack.Lib",
-      "Hash": "NMo36Y326Ks=",
-      "Size": 15080968,
-      "NumberOfArchives": 1342,
-      "SizeOfArchives": 79300200114,
-      "NumberOfInstalledFiles": 11377,
-      "SizeOfInstalledFiles": 113454027683
+      "Hash": "JTFDOLSZwqA=",
+      "Size": 19772814,
+      "NumberOfArchives": 1295,
+      "SizeOfArchives": 121928705537,
+      "NumberOfInstalledFiles": 6258,
+      "SizeOfInstalledFiles": 146033229814,
+      "TotalSize": 267961935351
     },
-    "version": "150.2"
+    "version": "154.0"
   }
 ]
