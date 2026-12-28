@@ -10,7 +10,7 @@
 
 ![](https://media.nexusmods.com/4/d/4d914fac-e46c-4416-b0b3-70355c940cd2.gif)
 
-- Pushed this small update out to remove the [Makeups for Minthara and dirt remove](https://www.nexusmods.com/baldursgate3/mods/1795) `Main`; `BG3 Loose` makeup file, which was broken with [Vortex](https://www.nexusmods.com/about/vortex/) version 1.11.3. I'll look at fixing it later, it's a super lowkey mod, we'll live without it for now. File for removing the blood which is permanently on her face in vanilla is still present though.
+- Pushed this small update out to remove the [Makeups for Minthara and dirt remove](https://www.nexusmods.com/baldursgate3/mods/1795) `Main`; `BG3 Loose` makeup file, which was broken with [Vortex](https://www.nexusmods.com/vortex) version 1.11.3. I'll look at fixing it later, it's a super lowkey mod, we'll live without it for now. File for removing the blood which is permanently on her face in vanilla is still present though.
 
 \- Information on the [About](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/revisions/93?tab=about) page is yet to include changes from Revisions 92 and 93.
 
