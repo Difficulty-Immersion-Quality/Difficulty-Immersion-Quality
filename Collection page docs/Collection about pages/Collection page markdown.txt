@@ -6,6 +6,6 @@ DIQ has been built up over more than 3 years, with thousands of hours spent on d
 
 # Additional links: [Discord](https://discord.gg/baldursgoonsacks) | [Ko-fi](https://ko-fi.com/baldursgoonsack) | [Github Planning Board](https://github.com/orgs/Difficulty-Immersion-Quality/projects/7/views/1)
 
-### Backup wikis, kept at parity with [Codeberg](https://codeberg.org/BaldursGoonsack/Difficulty-Immersion-Quality/wiki/00-Home): [GitHub](https://github.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/wiki) | [GitLab](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/00-Home)
+### Backup wikis, kept at parity with [Codeberg](https://codeberg.org/BaldursGoonsack/Difficulty-Immersion-Quality/wiki/00-Home): [GitHub](https://github.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/wiki/00-Home) | [GitLab](https://gitlab.com/Difficulty-Immersion-Quality/Difficulty-Immersion-Quality/-/wikis/00-Home)
 
 [![](https://i.postimg.cc/XN1HKPyx/MFW-you-don-t-read-the-wiki.png)](https://codeberg.org/BaldursGoonsack/Difficulty-Immersion-Quality/wiki/00-Home)
