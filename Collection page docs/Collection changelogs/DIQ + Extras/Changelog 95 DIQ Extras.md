@@ -1,20 +1,20 @@
-# Patch #6/Hotfix #25 - 🔥[Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Revision 95.
+# Patch #6/Hotfix #25 - 🔥[Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Revision 95.
 
 ### ✅Don't forget to endorse and upvote the collection if you enjoy it! 😘 You can support continued development via my [Ko-fi](https://ko-fi.com/baldursgoonsack)!💖
 
 ***
 
-- If you need the files which were previously optional for your current playthrough, make sure to only download the required files from [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj). Do not download any optional files from the archive!
+- If you need the files which were previously optional for your current playthrough, make sure to only download the required files from [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj). Do not download any optional files from the archive!
 - Alternatively, just Enable the two mods yourself in Vortex.
 
 ***
 
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog): 🗑
+### Moved to [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog): 🗑
 
 - [P4 NPC and Outfit Inspired Dyes (Character Class and Outfit Dyes)](https://www.nexusmods.com/baldursgate3/mods/1318)
 - [P4 Custom Dyes (Includes Sample Template)](https://www.nexusmods.com/baldursgate3/mods/1280)
 
-### Moved from [DIQ](https://next.nexusmods.com/baldursgate3/collections/pns4qv) to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
+### Moved from [DIQ](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) to [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg): 👔
 
 - [Blossom's Unique Presets](https://www.nexusmods.com/baldursgate3/mods/8560)
 - [Blossom's Presets](https://www.nexusmods.com/baldursgate3/mods/8317) \

@@ -25,7 +25,7 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 ### Classes and class features:📊
 
@@ -103,7 +103,7 @@
 
 # Moved 📨
 
-### Moved to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
+### Moved to [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg): 👔
 
 - [Modular Equipment](https://www.nexusmods.com/baldursgate3/mods/443)&#x20;
 - [Parrying Weapons](https://www.nexusmods.com/baldursgate3/mods/496)&#x20;

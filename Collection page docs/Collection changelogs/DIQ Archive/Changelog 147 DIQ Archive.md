@@ -1,4 +1,4 @@
-# Patch #8/Hotfix #36 - 🔥[Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Revision 147.
+# Patch #8/Hotfix #36 - 🔥[Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Revision 147.
 
 ***
 
@@ -6,7 +6,7 @@
 
 ***
 
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog): 🗑
+### Moved to [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog): 🗑
 
 - [Speak with Dead Rework and Tweaks](https://www.nexusmods.com/baldursgate3/mods/2144) `Speak with Dead Rework - Damaged Corpse Version`. (3.0.1)\
   Redundant.

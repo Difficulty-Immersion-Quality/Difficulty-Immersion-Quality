@@ -1,4 +1,4 @@
-# Patch #8/Hotfix #36 - 🔥[Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Revision 153.
+# Patch #8/Hotfix #36 - 🔥[Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Revision 153.
 
 ***
 
@@ -38,7 +38,7 @@
   There's some funkiness going on here that [Nzx](https://www.nexusmods.com/baldursgate3/users/43880642) will be looking at post v34 of [Baldur's Gate 3 Script Extender (BG3SE)](https://www.nexusmods.com/baldursgate3/mods/2172), with the creation of his code library. The mod will return after it's been fixed up.\
   If your hairstyle has been changed when you load back in to the game, it's probably because of this. With the mod removed, you should be able to use the mirror and have your hair properly stick.
 
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) from [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 🗑
+### Moved to [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog) from [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg): 🗑
 
 - [Fox Ears And Cat Tails By Ren](https://www.nexusmods.com/baldursgate3/mods/3141) `Fox Ears and Cat tails For All` (1.3)\
   This was breaking a few things cosmetically in the CC.

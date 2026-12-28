@@ -15,7 +15,7 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [Purchasable Camp Clothes and Underwear](https://www.nexusmods.com/baldursgate3/mods/1426) `All-in-One`\
   Reducing vendor clutter.

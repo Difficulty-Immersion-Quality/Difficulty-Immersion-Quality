@@ -10,7 +10,7 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [Addys Head Presets](https://www.nexusmods.com/baldursgate3/mods/2710)
 - [Patches for CC Mods](https://www.nexusmods.com/baldursgate3/mods/353) `Half Tief Modded Races Tail Patch`
@@ -83,7 +83,7 @@
 - [Kylin's Heads](https://www.nexusmods.com/baldursgate3/mods/6148)
 - [Tasha's Cauldron of Faces](https://www.nexusmods.com/baldursgate3/mods/6635)
 - [M Half Elf Head E Preset for Other Races](https://www.nexusmods.com/baldursgate3/mods/287)
-- [Laboutique](https://www.nexusmods.com/baldursgate3/mods/5194) `Custom Hairdo's`; `Collection of Horns`
+- [Laboutique](https://www.nexusmods.com/baldursgate3/mods/5194) `Labo's Custom Hairdo's`; `Labo's (Tiny) Collection of Horns`
 - [Jerinski's Alt Hairs](https://www.nexusmods.com/baldursgate3/mods/4163)
 - [Tav's Hair Salon](https://www.nexusmods.com/baldursgate3/mods/213)
 - [Icon and Race Patches for Tav's Hair Salon](https://www.nexusmods.com/baldursgate3/mods/3346)

@@ -12,7 +12,7 @@ So there's been some drama in the modding community in regards to Larian's commu
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [Repelling Blast Fix (Deprecated)](https://www.nexusmods.com/baldursgate3/mods/6034) \
   Redundant.

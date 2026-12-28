@@ -1,8 +1,8 @@
-# Patch #6/Hotfix #19 - 🔥[Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Revision 75.
+# Patch #6/Hotfix #19 - 🔥[Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Revision 75.
 
 ***
 
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog):
+### Moved to [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog):
 
 - [Repelling Blast Fix (Deprecated)](https://www.nexusmods.com/baldursgate3/mods/6034) Redundant.
 

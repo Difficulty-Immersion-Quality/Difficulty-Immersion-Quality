@@ -1,10 +1,10 @@
-# Patch #5/Hotfix #16 - 🔥[Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Revision 60.
+# Patch #5/Hotfix #16 - 🔥[Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Revision 60.
 
 ***
 
 # ALL MODS ARE NOW OPTIONAL AS INTENDED!
 
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog):
+### Moved to [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog):
 
 - [Difficulty Plus](https://www.nexusmods.com/baldursgate3/mods/2515) `Damage Plus - E`. Level to Damage Roll.
 - [Stronger Bosses and Enemies](https://www.nexusmods.com/baldursgate3/mods/782) `Tactician Plus Scaling - Changed Version`.

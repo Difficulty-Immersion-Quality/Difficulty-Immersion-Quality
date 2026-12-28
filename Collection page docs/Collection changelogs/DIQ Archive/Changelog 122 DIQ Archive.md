@@ -1,12 +1,12 @@
-# Patch #7/Hotfix #28 - 🔥[Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Revision 122.
+# Patch #7/Hotfix #28 - 🔥[Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Revision 122.
 
 ***
 
-- All mods moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) post Patch #7 are marked as "required" files in this download for my own sanity.
+- All mods moved to [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog) post Patch #7 are marked as "required" files in this download for my own sanity.
 
 ***
 
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) from [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv): 🗑
+### Moved to [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog) from [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv): 🗑
 
 - [Unlocked Unarmed Strike](https://www.nexusmods.com/baldursgate3/mods/1345) No clue what's going on with this mod, but it's not working rn I tried multiple versions. If not updated shortly will likely just make my own.
 - [Bags of Sorting - Bean's Preset with auto-sort function](https://www.nexusmods.com/baldursgate3/mods/2797) Replaced, has an issue with enabling weapon stacking when that's the role of other mods.
@@ -19,11 +19,11 @@
 
 ***
 
-### Moved back to [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) from [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog): 🗑
+### Moved back to [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) from [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog): 🗑
 
 - [Scribe - Mouseover Inspector](https://www.nexusmods.com/baldursgate3/mods/9200) Despite the listed SE v21 requirement in BG3MM, and the SE console errors it's not actually a problem.
 
-### Mods pending updates for return to [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv):
+### Mods pending updates for return to [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv):
 
 - [Epilogue Kisses For Wyll](https://www.nexusmods.com/baldursgate3/mods/9550)
 - [Astarion Kiss Dialogue Fixed](https://www.nexusmods.com/baldursgate3/mods/8471)
@@ -34,6 +34,6 @@
 - [Unlocked Unarmed Strike](https://www.nexusmods.com/baldursgate3/mods/1345)
 - [Universal Max Stack](https://www.nexusmods.com/baldursgate3/mods/4359)
 
-### Mods pending updates for return to [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z):
+### Mods pending updates for return to [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z):
 
 - [The Pugilist](https://www.nexusmods.com/baldursgate3/mods/7753)

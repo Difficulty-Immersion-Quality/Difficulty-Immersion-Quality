@@ -36,7 +36,7 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [Damage Preview 2](https://www.nexusmods.com/baldursgate3/mods/4137)
 - [SNEKUI (add Sneak Attack Charges to the player HUD and UI) (Patch 6 only)](https://www.nexusmods.com/baldursgate3/mods/8973)
@@ -86,7 +86,7 @@
   If your guardian is a dragonborn you probably ought to keep this for the duration of your playthrough.
 - [Moonrise Towers Tadpole Cargo Dialogue Bug Fix](https://www.nexusmods.com/baldursgate3/mods/8015)
 
-### Moved from [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z): 🗑
+### Moved from [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z): 🗑
 
 - [The Fathomless Patron for Warlock](https://www.nexusmods.com/baldursgate3/mods/2724) + `FathomlessPlunge(6.0.0)`
 - [The Genie Patron for Warlock](https://www.nexusmods.com/baldursgate3/mods/2895) + `GenieWarlock_ToggledWrath(1.0.0)`
@@ -109,7 +109,7 @@
 - [Oath of the Watchers - Paladin Subclass Lv20 Expansion (PATCH 8) ENG_KOR](https://www.nexusmods.com/baldursgate3/mods/18306)
 - [Kazstra's Virtual Tav x Tattoo Makeup and Scar Extender](https://www.nexusmods.com/baldursgate3/mods/16325) `KAVT - Kazstra's Virtual Tav`
 - [Kazstra's CC Body Tattoo Selector](https://www.nexusmods.com/baldursgate3/mods/17702) `OPTIONAL - Loose File Atlas`
-- [Ripped Physique - Body Retextures](https://www.nexusmods.com/baldursgate3/mods/13223) `AIO Hairless (VT)`; `Ripped Body Retexture - Wyll`
+- [Ripped Physique - Body Retextures](https://www.nexusmods.com/baldursgate3/mods/13223) `Ripped Body - AIO Hairless (VT)`; `Ripped Body Retexture - Wyll`
 - [Githyanki Ridged Spots (Body and Face) OVERHAUL](https://www.nexusmods.com/baldursgate3/mods/9058) `Githyanki Body Ridges - VirtualTextures`
 - [Piercing Improvement - Physics](https://www.nexusmods.com/baldursgate3/mods/6705) `Piercing sets - Barbarian`; `Piercing sets - Crimsonhilt Dirks`; `Piercing sets - Orpheus`; `Piercing sets - Silvergold Gala`
 - [HUNTRIX Head presets](https://www.nexusmods.com/baldursgate3/mods/18199) `Huntrix - UTAV`
@@ -131,7 +131,7 @@
 - [Hit Chance - Percentage to DC](https://www.nexusmods.com/baldursgate3/mods/18418)
 - [Faster Rolls Quartered](https://www.nexusmods.com/baldursgate3/mods/1561)
 - [Minimal Main Menu](https://www.nexusmods.com/baldursgate3/mods/18137)
-- [Ripped Physique - Body Retextures](https://www.nexusmods.com/baldursgate3/mods/13223) `AIO Hairy (VT)`\
+- [Ripped Physique - Body Retextures](https://www.nexusmods.com/baldursgate3/mods/13223) `Ripped Body - AIO Hairy (VT)`\
   Would have been main list, but elves share a body with the other normies and that's not immersive.
 - [Immersive World Textures](https://www.nexusmods.com/baldursgate3/mods/18252) `Immersive World Textures - Loose files`
 
@@ -143,7 +143,7 @@
 
 ### Class, spell and feat mods:✨
 
-- [Goon's Spell Overhaul](https://www.nexusmods.com/baldursgate3/mods/15481) `Cantrips`; `Level 1`; `Level 2`
+- [Goon's Spell Overhaul](https://www.nexusmods.com/baldursgate3/mods/15481) `Goon's Spell Overhaul - Cantrips`; `Goon's Spell Overhaul - Level 1`; `Goon's Spell Overhaul - Level 2`
 - [True Darkness - 5e RAW](https://www.nexusmods.com/baldursgate3/mods/13542)
 - [Animate Dead Plus Plus - Necromancy Patch](https://www.nexusmods.com/baldursgate3/mods/642)
 - [Valkrana's Spellbook - 15 New Necromancy Spells](https://www.nexusmods.com/baldursgate3/mods/1258)
@@ -169,9 +169,9 @@
 - [Unholy Smite for Oathbreakers](https://www.nexusmods.com/baldursgate3/mods/15366)
 - [Goon's Rogue Overhaul](https://www.nexusmods.com/baldursgate3/mods/17612) \
   Respec out of Rogue prior to updating to, or adding 1.1.0.0+ mid-playthrough. Modifying action resources can be funky if they're in use.
-- [The Ruffian - A Strength Rogue](https://www.nexusmods.com/baldursgate3/mods/13512) + `Grappling Framework Extension`
+- [The Ruffian - A Strength Rogue](https://www.nexusmods.com/baldursgate3/mods/13512) + `The Ruffian - Grappling Framework Extension`
 - [Goon's Sorcerer Overhaul](https://www.nexusmods.com/baldursgate3/mods/17657)
-- [Goon's Coffee Lock - Use Warlock Spell Slots First](https://www.nexusmods.com/baldursgate3/mods/17634) `Decaf`
+- [Goon's Coffee Lock - Use Warlock Spell Slots First](https://www.nexusmods.com/baldursgate3/mods/17634) `Goon's Coffee Lock - Decaf`
 - [Goon's Wizard Overhaul](https://www.nexusmods.com/baldursgate3/mods/17659)
 - [Valkrana's Necrobroker - Wizard Subclass](https://www.nexusmods.com/baldursgate3/mods/17919)
 - [5e Spells Compatibility Patch](https://www.nexusmods.com/baldursgate3/mods/7054)
@@ -184,11 +184,11 @@
 - [Armory - Auto-Transmog Vanity Outfit Manager](https://www.nexusmods.com/baldursgate3/mods/14717)
 - [Absolute's Laboratory - NPC and Combat Inspector and Mutator](https://www.nexusmods.com/baldursgate3/mods/16217)
 - [Grit and Glory - Injuries Exhaustion and Madness - MCM](https://www.nexusmods.com/baldursgate3/mods/14863) + `Injuries - JWL Discordant Instruments Patch`
-- [Ultimate NPC Stat Overhaul (UNSO)](https://www.nexusmods.com/baldursgate3/mods/15535) + `Extras`
+- [Ultimate NPC Stat Overhaul (UNSO)](https://www.nexusmods.com/baldursgate3/mods/15535) + `Ultimate NPC Stat Overhaul - Extras`
 - [Valkrana's Undead Encounters - New Bosses Fights Items and Allies - Including Act 3](https://www.nexusmods.com/baldursgate3/mods/9024)
 - [Illithid Powers Overhaul 2](https://www.nexusmods.com/baldursgate3/mods/5105) + `Half Potency`
 - [Goon's Slayer Overhaul](https://www.nexusmods.com/baldursgate3/mods/17963)
-- [Goon's Short Legs Overhaul - Full Movement for Short Races](https://www.nexusmods.com/baldursgate3/mods/17616) `UNSO`
+- [Goon's Short Legs Overhaul - Full Movement for Short Races](https://www.nexusmods.com/baldursgate3/mods/17616) `Goon's Short Legs Overhaul - UNSO`
 - [Goon's Condition and Surface Overhaul](https://www.nexusmods.com/baldursgate3/mods/17320)
 - [Gale and His Netherese Orb - A Magical Appetite](https://www.nexusmods.com/baldursgate3/mods/14442) `Devouring Allergy`
 - [Power Hunger - Story Buffs Enhanced](https://www.nexusmods.com/baldursgate3/mods/3989)

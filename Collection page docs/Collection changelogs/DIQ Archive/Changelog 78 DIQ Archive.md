@@ -1,10 +1,10 @@
-# Patch #6/Hotfix #20 - 🔥[Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Revision 78.
+# Patch #6/Hotfix #20 - 🔥[Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Revision 78.
 
 ***
 
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog):
+### Moved to [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog):
 
-- [Vivid Landscapes](https://www.nexusmods.com/baldursgate3/mods/7421) `Rough Sea - Best Performance`. Merged with main file.
+- [Vivid Landscapes](https://www.nexusmods.com/baldursgate3/mods/7421) `Vivid Landscapes - Rough Sea - Best Performance`. Merged with main file.
 - [Plus UI - High Resolution Icons](https://www.nexusmods.com/baldursgate3/mods/5631) allegedly non-functional.
 
 ### Swapped Out:

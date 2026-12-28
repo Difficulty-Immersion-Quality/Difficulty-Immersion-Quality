@@ -1,4 +1,4 @@
-# Patch #8/Hotfix #36 - 🔥[Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Revision 145.
+# Patch #8/Hotfix #36 - 🔥[Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Revision 145.
 
 ***
 
@@ -95,7 +95,7 @@
 
 ***
 
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) from [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg): 🗑
+### Moved to [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog) from [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg): 🗑
 
 - [Padmes Vanilla Masc Heads to Other Races](https://www.nexusmods.com/baldursgate3/mods/287) `UT - M_HEL_Head_E_Other_Races`. (UT2.0.0.3)
 - [Poesielibre's Head Experiment](https://www.nexusmods.com/baldursgate3/mods/11962) `Head Experiment Unique Tav Patch`. (1.0)
@@ -177,7 +177,7 @@
 
 ***
 
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) from [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm): 🗑
+### Moved to [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog) from [DIQ Horny](https://www.nexusmods.com/games/baldursgate3/collections/1uysmm): 🗑
 
 - [Lewd Add-on Animations for BG3SX Framework](https://www.nexusmods.com/baldursgate3/mods/12097) `BG3SX Genitals Patch`.\
   Deprecated.

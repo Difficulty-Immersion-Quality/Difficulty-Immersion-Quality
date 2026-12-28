@@ -13,7 +13,7 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [Extra Game Hairs](https://www.nexusmods.com/baldursgate3/mods/4494) \
   One of the NPC hairs is a pretty big spoiler as the name is included. Others in the collection don't bother me near as much, very small selection of hairs that won't be missed.

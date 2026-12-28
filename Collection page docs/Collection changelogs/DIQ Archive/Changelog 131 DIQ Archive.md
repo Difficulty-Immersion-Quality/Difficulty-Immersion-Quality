@@ -1,4 +1,4 @@
-# Patch #7/Hotfix #28 - 🔥[Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Revision 131.
+# Patch #7/Hotfix #28 - 🔥[Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Revision 131.
 
 ***
 
@@ -6,7 +6,7 @@
 
 ***
 
-### Moved from [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv): 🗑
+### Moved from [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv): 🗑
 
 - [Tutorial Chest Summoning](https://www.nexusmods.com/baldursgate3/mods/457) It's been associated with error code 222, when large amount of items are put in/taken out over time. It can cook a save, or that's what seems to be happening anyway.
 - [Transmog Enhanced](https://www.nexusmods.com/baldursgate3/mods/2922) + `TE Hide Appearance Ring`.\
@@ -28,19 +28,19 @@
 - [Origin Class Selection Unlocker](https://www.nexusmods.com/baldursgate3/mods/14454) I don't know why I added this, redundant lmao.
 - [Odds and Ends for Lani](https://www.nexusmods.com/baldursgate3/mods/14041) `Draconic Scales`. Replaced with a 4k version.
 
-### Moved from [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z): 🗑
+### Moved from [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z): 🗑
 
 - [Titan's Grip Feat](https://www.nexusmods.com/baldursgate3/mods/12712) Wrecks 2h animations.
 
 ***
 
-### Moved back to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 🗑
+### Moved back to [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg): 🗑
 
 - [Durge's Horns - Dark Urge Dragonborn CC](https://www.nexusmods.com/baldursgate3/mods/13315) Updated.
 
 ***
 
-### Mods pending updates for return to [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv):
+### Mods pending updates for return to [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv):
 
 - [Epilogue Kisses For Wyll](https://www.nexusmods.com/baldursgate3/mods/9550)
 - [Astarion Kiss Dialogue Fixed](https://www.nexusmods.com/baldursgate3/mods/8471)
@@ -49,6 +49,6 @@
   I guess I wouldn't mind seeing this updated too, even if it's not as needed on Patch #7.
 - [Universal Max Stack](https://www.nexusmods.com/baldursgate3/mods/4359)
 
-### Mods pending updates for return to [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z):
+### Mods pending updates for return to [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z):
 
 - [The Pugilist](https://www.nexusmods.com/baldursgate3/mods/7753)

@@ -11,12 +11,12 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [DIQ Loading Screen Hints](https://www.nexusmods.com/baldursgate3/mods/7644) \
   Main file replaced with `Goon's Immersive Hints`.
 
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) from [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z): 🗑
+### Moved to [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog) from [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z): 🗑
 
 - [Marauder (Rogue Subclass)](https://www.nexusmods.com/baldursgate3/mods/12384) \
   You will have to respec out of this class entirely, no CF support and breaks Rogue multiclassing not sure how I missed this prior to adding it.
@@ -25,7 +25,7 @@
 
 # Moved 📨
 
-### Moved to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
+### Moved to [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg): 👔
 
 - [Kay's Hair Mod](https://www.nexusmods.com/baldursgate3/mods/4023)
 
@@ -65,7 +65,7 @@
 
 - [Goon's Loading Screen Hints](https://www.nexusmods.com/baldursgate3/mods/7644) \
   New version `Goon's Immersive Hints`.
-- [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `Misc Patches`\
+- [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `DIQ Misc Patches`\
   I now also have `Norbyte's BG3SE Configs` downloaded from here as a mod so my local SE settings don't overwrite.
 - [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) `Nerfs`; `Misc Items`
 - [Hardcore Help](https://www.nexusmods.com/baldursgate3/mods/10340)

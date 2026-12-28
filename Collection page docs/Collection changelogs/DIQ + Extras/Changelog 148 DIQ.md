@@ -37,7 +37,7 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 ### Spells:✨
 
@@ -117,13 +117,13 @@ This revision has been the sum of hundreds of hours of development, it's a big s
 
 # Moved 📨
 
-### Moved to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
+### Moved to [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg): 👔
 
 - [Ellian's Hair](https://www.nexusmods.com/baldursgate3/mods/1394)&#x20;
 - [Ellian's heads](https://www.nexusmods.com/baldursgate3/mods/2939) `Ellian's Heads (no requirements)`
 - [Midnight Lover Set (Body 1 and 2) - DELETED](https://www.nexusmods.com/baldursgate3/mods/8665) `BW_Midnight_Lover_Set`
 
-### Moved from [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) to [DIQ](https://next.nexusmods.com/baldursgate3/collections/pns4qv): 🧙🏻‍♂️
+### Moved from [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) to [DIQ](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv): 🧙🏻‍♂️
 
 - [Durge's mangled head - Dark Urge Dragonborn CC](https://www.nexusmods.com/baldursgate3/mods/9702)&#x20;
 - [Crystal Crown - Gem Dragonborn CC](https://www.nexusmods.com/baldursgate3/mods/10292)&#x20;

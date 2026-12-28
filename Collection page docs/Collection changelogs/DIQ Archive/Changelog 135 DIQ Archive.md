@@ -1,4 +1,4 @@
-# Patch #7/Hotfix #28 - 🔥[Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Revision 135.
+# Patch #7/Hotfix #28 - 🔥[Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Revision 135.
 
 ***
 
@@ -6,7 +6,7 @@
 
 ***
 
-### Moved from [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv): 🗑
+### Moved from [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv): 🗑
 
 - [Valdacil's Spell Adjustments (Vanilla and 5E Spells)](https://www.nexusmods.com/baldursgate3/mods/4426) `Vanilla`; `VSA (Patch) - Clerics Subclasses`; `VSA (Vanilla) - Remove VFX`.
 - [Rebalance - Level 1 Spells](https://www.nexusmods.com/baldursgate3/mods/5221)
@@ -73,7 +73,7 @@
 - [Male Elf and Drow Heads](https://www.nexusmods.com/baldursgate3/mods/342) Removed from Nexus.
 - [Dialogue Voice Quality Restoration (DVQR)](https://www.nexusmods.com/baldursgate3/mods/8224) `1. DVQR - Main`. (I DON'T KNOW WHERE THIS FILE WENT)
 
-### Moved from [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z): 🗑
+### Moved from [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z): 🗑
 
 - [Unholy Smite - Empowering Oathbreakers (And Other Paladin Subclasses)](https://www.nexusmods.com/baldursgate3/mods/7609) `Unholy Smite - For Blackguard`. We're using [Improved Unholy Smite for Oathbreakers](https://www.nexusmods.com/baldursgate3/mods/12916) now, and Blackguard has enough of its own smites anyway.
 - [Ironhand Grenadier Class](https://www.nexusmods.com/baldursgate3/mods/14609) Breaks Rogue default ability score spreads, including Astarions.

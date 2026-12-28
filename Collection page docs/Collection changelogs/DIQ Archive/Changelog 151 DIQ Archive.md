@@ -1,4 +1,4 @@
-# Patch #8/Hotfix #36 - 🔥[Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Revision 151.
+# Patch #8/Hotfix #36 - 🔥[Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Revision 151.
 
 ***
 
@@ -78,7 +78,7 @@
 - [Trips' Shader Pack](https://www.nexusmods.com/baldursgate3/mods/4752) `Trips' Shader Compendium` (2.1.0.0)
 - [UT - KAVT - Universal Automatic Patcher (UAP)](https://www.nexusmods.com/baldursgate3/mods/20629) `UT KAVT Universal Automatic Patcher 2.1.0`
 
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) from [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 🗑
+### Moved to [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog) from [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg): 🗑
 
 - [Corset Outfit Variations](https://www.nexusmods.com/baldursgate3/mods/5889) `HW_RandomCorset (Unique Tav)` (1.3.1)
 - [Scantily Outfit Separator](https://www.nexusmods.com/baldursgate3/mods/6643) `Scantily Separator Unique Tav Compatibility Patch` (1.4.0)

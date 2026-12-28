@@ -15,7 +15,7 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [Lethal AI](https://www.nexusmods.com/baldursgate3/mods/1465)
 - [Tadpole Dialogue Without Resting](https://www.nexusmods.com/baldursgate3/mods/2162)

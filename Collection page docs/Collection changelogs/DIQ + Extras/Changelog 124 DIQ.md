@@ -10,7 +10,7 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [Tadpole Dialogue Without Resting](https://www.nexusmods.com/baldursgate3/mods/2162)
 - [Long Rest Bugfix](https://www.nexusmods.com/baldursgate3/mods/1706)

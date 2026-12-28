@@ -10,9 +10,9 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
-- [Vivid Landscapes](https://www.nexusmods.com/baldursgate3/mods/7421) `Rough Sea - Best Performance`\
+- [Vivid Landscapes](https://www.nexusmods.com/baldursgate3/mods/7421) `Vivid Landscapes - Rough Sea - Best Performance`\
   Merged with main file.
 - [Plus UI - High Resolution Icons](https://www.nexusmods.com/baldursgate3/mods/5631) \
   allegedly non-functional.

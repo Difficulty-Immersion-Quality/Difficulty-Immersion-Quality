@@ -11,7 +11,7 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - Nothing of consequence.
 - [No Intro](https://www.nexusmods.com/baldursgate3/mods/680)
@@ -35,7 +35,7 @@
 
 - [Attunement (And Rarity Limits)](https://www.nexusmods.com/baldursgate3/mods/14576)
 - [Veil and Venom - Rogue Equipment](https://www.nexusmods.com/baldursgate3/mods/14586)
-- [Moonblade Of Selune](https://www.nexusmods.com/baldursgate3/mods/14616) `Aylin Only`
+- [Moonblade Of Selune](https://www.nexusmods.com/baldursgate3/mods/14616) `Moonblade of Selune - Aylin Only`
 - [Dark Urge - Rebirth](https://www.nexusmods.com/baldursgate3/mods/14598) `(Option 2) Dark Urge - Rebirth - Saving Throw`
 - [Pact of the Shroud](https://www.nexusmods.com/baldursgate3/mods/6001)
 - [NPC Redesign - Church of Shar by AzazeL (WIP)](https://www.nexusmods.com/baldursgate3/mods/14620) `Viconia DeVir`\
@@ -43,7 +43,7 @@
 - [Wyllzel Flirty Banter Restored - Wyll Cinematic Universe Mod 3 (WCU)](https://www.nexusmods.com/baldursgate3/mods/14566)
 - [The Leg Thing - Astarion's Act 3 Camera Tweaks](https://www.nexusmods.com/baldursgate3/mods/11460)
 - [Bloodmoon Armour Set](https://www.nexusmods.com/baldursgate3/mods/11493) \
-  Was supposed to be in [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) lol.
+  Was supposed to be in [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) lol.
 
 ***
 
@@ -72,7 +72,7 @@
 - [Secret Scrolls for 5e Spells](https://www.nexusmods.com/baldursgate3/mods/2145) + `Unlocked`
 - [Goon's Passive Library for Combat Extender](https://www.nexusmods.com/baldursgate3/mods/12834)
 - [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `DIQ Misc Patches`
-- [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) `Clothing Patches`; `Item Nerf Patches`; `Miscellaneous Item Patches`
+- [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) `DIQ Clothing Patches`; `Item Nerf Patches`; `DIQ Miscellaneous Item Patches`
 - [Arcane Jinx Hairstyle](https://www.nexusmods.com/baldursgate3/mods/13402)
 - [Viconia and Sarevok head replacement WIP](https://www.nexusmods.com/baldursgate3/mods/8751) `Sarevok head replacement`\
   Replaces `Viconia and Sarevok head replacement`.

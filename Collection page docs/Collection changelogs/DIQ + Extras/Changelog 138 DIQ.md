@@ -11,8 +11,8 @@
 
 ***
 
-- Support for [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z) and [DIQ Armoury](https://next.nexusmods.com/baldursgate3/collections/y7cdjf) is being dropped, select mods will be included in the main collection.
-- ❗️Mid-playthrough updating will be pretty tedious if you were using [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z) and/or [DIQ Armoury](https://next.nexusmods.com/baldursgate3/collections/y7cdjf), you'll basically want to use [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) on every single mod from those collections, and I make no guarantee it will just work no problem.
+- Support for [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z) and [DIQ Armoury](https://www.nexusmods.com/games/baldursgate3/collections/y7cdjf) is being dropped, select mods will be included in the main collection.
+- ❗️Mid-playthrough updating will be pretty tedious if you were using [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z) and/or [DIQ Armoury](https://www.nexusmods.com/games/baldursgate3/collections/y7cdjf), you'll basically want to use [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) on every single mod from those collections, and I make no guarantee it will just work no problem.
 - A long standing issue with the House of Grief going hostile upon entry should be resolved. \
   [NPC Visual Overhaul (WIP) - NPC VO](https://www.nexusmods.com/baldursgate3/mods/11373) had an improper overwrite of a minor character's stat entry leading them to turn up dead, this messed with things and was easily patched. If the issue persists after having visited lower city for the first time on Revision 138, please report it here in [Discord](https://discord.com/invite/baldursgoonsacks) -\> [Sharran Cloister is automatically hostile - House of Grief](https://ptb.discord.com/channels/1174823496086470716/1322592638947557510).
 - I spent many hours going over dialogue mods with a fine tooth comb, everything should be compatible and very functional. [Really Shadowheart](https://www.nexusmods.com/baldursgate3/mods/11524) is gone, but so too is the headache that came with including it, as it touched many files, many many files.
@@ -56,7 +56,7 @@ g
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 ### Gameplay:🧌
 
@@ -152,12 +152,12 @@ g
 
 # Moved 📨
 
-### Moved to [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) from [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z):🧙🏻‍♂️
+### Moved to [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) from [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z):🧙🏻‍♂️
 
 - [Psychic Armory](https://www.nexusmods.com/baldursgate3/mods/14476)
 - [Mesmerist - Pathfinder 1e Class Conversion](https://www.nexusmods.com/baldursgate3/mods/11854)
 - [The Alchemist](https://www.nexusmods.com/baldursgate3/mods/14175)
-- [Huffman's Magus - A Class of Spell and Steel](https://www.nexusmods.com/baldursgate3/mods/17765) + `5e Spells Add-On`
+- [Huffman's Magus - A Class of Spell and Steel](https://www.nexusmods.com/baldursgate3/mods/17765) + `The Magus - 5e Spells Add-On`
 - [Inquisitor Class](https://www.nexusmods.com/baldursgate3/mods/18318)
 
 ***
@@ -167,7 +167,7 @@ g
 ### Gameplay:🧌
 
 - [Full Restore Fix](https://www.nexusmods.com/baldursgate3/mods/18642)
-- [Heavy Weapons RAW](https://www.nexusmods.com/baldursgate3/mods/19028) `5R 2024`\
+- [Heavy Weapons RAW](https://www.nexusmods.com/baldursgate3/mods/19028) `Heavy Weapons RAW - 5R 2024`\
   GWM changes from this mod are entirely overwritten.
 - [Summon Initiative Fixer](https://www.nexusmods.com/baldursgate3/mods/8692)
 - [Spells of Exandria](https://www.nexusmods.com/baldursgate3/mods/18441)
@@ -238,7 +238,7 @@ g
 
 ### Spells:✨
 
-- [Goon's Spell Overhaul](https://www.nexusmods.com/baldursgate3/mods/15481) `Cantrips`; `Level 1`; `Level 7`; `Misc`
+- [Goon's Spell Overhaul](https://www.nexusmods.com/baldursgate3/mods/15481) `Goon's Spell Overhaul - Cantrips`; `Goon's Spell Overhaul - Level 1`; `Goon's Spell Overhaul - Level 7`; `Goon's Spell Overhaul - Misc`
 - [5e Spells](https://www.nexusmods.com/baldursgate3/mods/125)
 - [Advanced Tabletop Spells](https://www.nexusmods.com/baldursgate3/mods/14429)
 - [Valkrana's Spellbook - 15 New Necromancy Spells](https://www.nexusmods.com/baldursgate3/mods/1258)
@@ -261,7 +261,7 @@ g
 - [UA6 Invoke Duplicity](https://www.nexusmods.com/baldursgate3/mods/5311)
 - [Echo Knight Fighter Subclass](https://www.nexusmods.com/baldursgate3/mods/3939)
 - [5e Oath of the Watchers - Paladin Subclass Lv20 Expansion (PATCH 8) ENG_KOR](https://www.nexusmods.com/baldursgate3/mods/18306)
-- [Goon's Coffee Lock - Use Warlock Spell Slots First](https://www.nexusmods.com/baldursgate3/mods/17634) `Decaf`\
+- [Goon's Coffee Lock - Use Warlock Spell Slots First](https://www.nexusmods.com/baldursgate3/mods/17634) `Goon's Coffee Lock - Decaf`\
   Still gotta fix a pretty big bug here, the Warlock spell slot versions don't actually cost anything despite the tooltip.
 - [Goon's Wizard Overhaul](https://www.nexusmods.com/baldursgate3/mods/17659)
 - [Valkrana's Necrobroker - Wizard Subclass](https://www.nexusmods.com/baldursgate3/mods/17919)
@@ -271,7 +271,7 @@ g
 - [WASD Character Movement](https://www.nexusmods.com/baldursgate3/mods/781)
 - [Native Camera Tweaks](https://www.nexusmods.com/baldursgate3/mods/945)
 - [Absolute's Laboratory - NPC and Combat Inspector and Mutator](https://www.nexusmods.com/baldursgate3/mods/16217)
-- [Ultimate NPC Stat Overhaul (UNSO)](https://www.nexusmods.com/baldursgate3/mods/15535) + `Extras`
+- [Ultimate NPC Stat Overhaul (UNSO)](https://www.nexusmods.com/baldursgate3/mods/15535) + `Ultimate NPC Stat Overhaul - Extras`
 - [Valkrana's Undead Encounters - New Bosses Fights Items and Allies - Including Act 3](https://www.nexusmods.com/baldursgate3/mods/9024)
 - [Grit and Glory - Injuries Exhaustion and Madness - MCM](https://www.nexusmods.com/baldursgate3/mods/14863)
 - [Dr. Kekyll's Grappling Framework](https://www.nexusmods.com/baldursgate3/mods/3382)

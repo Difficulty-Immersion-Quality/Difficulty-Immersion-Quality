@@ -12,7 +12,7 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [Infinite Turn Fix](https://www.nexusmods.com/baldursgate3/mods/11440)
 - [(Beta) EasyDye with in-game UI](https://www.nexusmods.com/baldursgate3/mods/12007)
@@ -39,7 +39,7 @@ The following mods are not safe to remove mid-playthrough:
 
 # Moved 📨
 
-### Moved to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
+### Moved to [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg): 👔
 
 - [Mantis' Face Preset Collections](https://www.nexusmods.com/baldursgate3/mods/11456) `Fantasy Presets`\
   Fixed!

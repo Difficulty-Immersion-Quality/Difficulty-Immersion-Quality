@@ -1,4 +1,4 @@
-# Patch #8/Hotfix #35 - 🔥[Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Revision 143.
+# Patch #8/Hotfix #35 - 🔥[Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Revision 143.
 
 ***
 
@@ -6,7 +6,7 @@
 
 ***
 
-## Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog): 🗑
+## Moved to [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog): 🗑
 
 > Any class mods you started the game as may have included custom items, and will also require use of [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) for mid-playthrough updating.
 
@@ -33,7 +33,7 @@
 ### Feats:💪
 
 - [Essential Feats](https://www.nexusmods.com/baldursgate3/mods/5623) (1.0.11)
-- [Stackable ASI Feats - Uncapped Feat Selection and Ability Score Increases](https://www.nexusmods.com/baldursgate3/mods/13238) `Essential Feats Patch`. (1.5.0.4)\
+- [Stackable ASI Feats - Uncapped Feat Selection and Ability Score Increases](https://www.nexusmods.com/baldursgate3/mods/13238) `Stackable ASI Feats - Essential Feats Patch`. (1.5.0.4)\
   Feats that begin intruding on class features, invalidating stuff that otherwise exists to be used.
 
 ### Classes and class features:📊
@@ -122,7 +122,7 @@
 
 ***
 
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) from [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 🗑
+### Moved to [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog) from [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg): 🗑
 
 - [Basket Underwear to Underwear Slot](https://www.nexusmods.com/baldursgate3/mods/1186) (1.0.8) \
   Deprecated, my [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) inherently do this now.

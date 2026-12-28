@@ -1,10 +1,10 @@
-# Patch #8/Hotfix #36 - 🔥[Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Revision 148.
+# Patch #8/Hotfix #36 - 🔥[Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Revision 148.
 
 ### ✅Don't forget to endorse and upvote the collection if you enjoy it! 😘 You can support continued development via my [Ko-fi](https://ko-fi.com/baldursgoonsack)!💖
 
 ***
 
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog): 🗑
+### Moved to [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog): 🗑
 
 - [No Crest for Dragonborn](https://www.nexusmods.com/baldursgate3/mods/13054)
 - [Reforged Assets DMH- Dark Urge Dragonborn CC](https://www.nexusmods.com/baldursgate3/mods/13314)
@@ -24,7 +24,7 @@
 - [Seadragon Assets Rathgor - Dragonborn CC](https://www.nexusmods.com/baldursgate3/mods/13661)
 - [DMH Assets Rathgor - Dark Urge Dragonborn CC](https://www.nexusmods.com/baldursgate3/mods/13726)
 
-### Moved to [DIQ](https://next.nexusmods.com/baldursgate3/collections/pns4qv): 🧙🏻‍♂️
+### Moved to [DIQ](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv): 🧙🏻‍♂️
 
 - [Durge's mangled head - Dark Urge Dragonborn CC](https://www.nexusmods.com/baldursgate3/mods/9702)
 - [Crystal Crown Pearl - Gem Dragonborn CC](https://www.nexusmods.com/baldursgate3/mods/13329)
@@ -38,7 +38,7 @@
 - [Slayer Assets - Dark Urge Dragonborn CC](https://www.nexusmods.com/baldursgate3/mods/13525)
 - [Quil to Pearl - NPC Dragonborn replacer](https://www.nexusmods.com/baldursgate3/mods/15717)
 
-### Moved from [DIQ](https://next.nexusmods.com/baldursgate3/collections/pns4qv) to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
+### Moved from [DIQ](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) to [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg): 👔
 
 - [Ellian's Hair](https://www.nexusmods.com/baldursgate3/mods/1394)
 - [Ellian's heads](https://www.nexusmods.com/baldursgate3/mods/2939) `Ellian's Heads (no requirements)`

@@ -4,7 +4,7 @@
 
 ***
 
-The load order will probably be overhauled to be in line with the recommendations I've seen before revision 40 is released, check back for that in the [Discord](https://discord.com/invite/baldursgoonsacks) or on the [About page](https://next.nexusmods.com/baldursgate3/collections/pns4qv/revisions/38?tab=about).\
+The load order will probably be overhauled to be in line with the recommendations I've seen before revision 40 is released, check back for that in the [Discord](https://discord.com/invite/baldursgoonsacks) or on the [About page](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/revisions/38?tab=about).\
 \
 **Note:** As a precaution I advise respeccing your character(s) to another non-caster class (Barbarian/Rogue/Fighter) whenever your class/subclass gets an update; then redoing your build after updating. Alternatively, you can just update, and if you have issues try respeccing and/or reverting to previous mod version/revision. (This is a case by case basis, read the individual mod changelog/instructions, follow the precaution, or wing it?)
 

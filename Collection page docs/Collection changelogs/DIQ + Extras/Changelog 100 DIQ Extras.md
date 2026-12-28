@@ -1,10 +1,10 @@
-# Patch #6/Hotfix #25 - 🔥[Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Revision 100.
+# Patch #6/Hotfix #25 - 🔥[Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Revision 100.
 
 ### ✅Don't forget to endorse and upvote the collection if you enjoy it! 😘 You can support continued development via my [Ko-fi](https://ko-fi.com/baldursgoonsack)!💖
 
 ***
 
-### Moved from [DIQ](https://next.nexusmods.com/baldursgate3/collections/pns4qv) to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
+### Moved from [DIQ](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) to [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg): 👔
 
 - [Lydia's Heads](https://www.nexusmods.com/baldursgate3/mods/5706) \
   Now has a separate files for the shorties too.

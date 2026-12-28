@@ -1,4 +1,4 @@
-# Patch #6/Hotfix #25 - 🔥[Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Revision 95.🔥
+# Patch #6/Hotfix #25 - 🔥[Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Revision 95.🔥
 
 ***
 
@@ -6,12 +6,12 @@
 
 ***
 
-### Moved from [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)'s Required Files: 🗑
+### Moved from [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) to [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)'s Required Files: 🗑
 
 - [P4 NPC and Outfit Inspired Dyes (Character Class and Outfit Dyes)](https://www.nexusmods.com/baldursgate3/mods/1318)
 - [P4 Custom Dyes (Includes Sample Template)](https://www.nexusmods.com/baldursgate3/mods/1280)
 
-### Additional Mods Moved from [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog): 🗑
+### Additional Mods Moved from [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) to [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog): 🗑
 
 - [Visible Shields](https://www.nexusmods.com/baldursgate3/mods/492)
 - [That Unsightly Mole - A Very Subtle Astarion Edit](https://www.nexusmods.com/baldursgate3/mods/1613)

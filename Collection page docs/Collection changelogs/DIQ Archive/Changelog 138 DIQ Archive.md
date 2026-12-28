@@ -1,4 +1,4 @@
-# Patch #8/Hotfix #34 - 🔥[Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Revision 138.
+# Patch #8/Hotfix #34 - 🔥[Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Revision 138.
 
 ***
 

@@ -9,7 +9,7 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [Ajax's Degreaser](https://www.nexusmods.com/baldursgate3/mods/14194) \
   Gotta hit this with [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) prior to updating.
@@ -50,7 +50,7 @@
 
 ### Added to optional mods: 💯
 
-- [Less Crowd Characters](https://www.nexusmods.com/baldursgate3/mods/9746) `None`\
+- [Less Crowd Characters](https://www.nexusmods.com/baldursgate3/mods/9746) `Less Crowd Characters - None`\
   Can help performance.
 
 ***

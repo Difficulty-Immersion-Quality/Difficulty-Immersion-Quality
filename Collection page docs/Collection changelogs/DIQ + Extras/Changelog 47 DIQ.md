@@ -20,7 +20,7 @@ I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING MODS TO
 
 - [Companions Panel and Camp Chest Everywhere](https://www.nexusmods.com/baldursgate3/mods/4968)
 - [Ellian's heads](https://www.nexusmods.com/baldursgate3/mods/2939) \
-  Added back in from [The DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj) because it's been updated and made public on Nexus again.
+  Added back in from [The DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj) because it's been updated and made public on Nexus again.
 - [Vanilla Weapon OverHaul - Crafting Compatible](https://www.nexusmods.com/baldursgate3/mods/3114) `Vanilla Weapon Overhaul-Arsenal Compatible`
 
 ***

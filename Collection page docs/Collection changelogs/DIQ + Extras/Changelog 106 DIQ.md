@@ -9,7 +9,7 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [Monk - Way of the Kensei Subclass Standalone](https://www.nexusmods.com/baldursgate3/mods/3332) \
   Respec out of this class.
@@ -27,7 +27,7 @@
 
 # Moved 📨
 
-### Moved to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
+### Moved to [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg): 👔
 
 - [Dissidia Heads - Male T2 and T4 Presets -](https://www.nexusmods.com/baldursgate3/mods/2188)
 - [New CC Head Presets Vol. 2](https://www.nexusmods.com/baldursgate3/mods/7370)
@@ -52,7 +52,7 @@
 - [Dye Support for Shields](https://www.nexusmods.com/baldursgate3/mods/11768)
 - [Alternative Shadowheart Tattoos](https://www.nexusmods.com/baldursgate3/mods/8115) `Asymmetrical with Chest Tattoo`
 - [Companions - Old Shaders](https://www.nexusmods.com/baldursgate3/mods/4774) + `Textures`\
-  Back from [Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj).
+  Back from [Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj).
 - [Action Resource Passives](https://www.nexusmods.com/baldursgate3/mods/8913)
 
 ### Added to optional mods: 💯
@@ -73,7 +73,7 @@
 - [Valkrana's Spellbook](https://www.nexusmods.com/baldursgate3/mods/1258)
 - [Animate Dead Plus Plus](https://www.nexusmods.com/baldursgate3/mods/642) + `SE Automation`
 - [Automated Summons](https://www.nexusmods.com/baldursgate3/mods/10922)
-- [Valkrana's Skeleton Crew](https://www.nexusmods.com/baldursgate3/mods/4496) `Feat`
+- [Valkrana's Skeleton Crew](https://www.nexusmods.com/baldursgate3/mods/4496) `Valkrana's Skeleton Crew Feat`
 - [Death Soul - Sorcerer Subclass](https://www.nexusmods.com/baldursgate3/mods/5763)
 - [5e Psi Warrior - Fighter Subclasss](https://www.nexusmods.com/baldursgate3/mods/11413)
 - [Circle of the Blighted Druid Subclass](https://www.nexusmods.com/baldursgate3/mods/8805)

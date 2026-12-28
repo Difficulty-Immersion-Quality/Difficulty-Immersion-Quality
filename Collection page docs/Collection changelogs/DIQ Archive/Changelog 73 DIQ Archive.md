@@ -1,8 +1,8 @@
-# Patch #6 - 🔥[Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Revision 73.
+# Patch #6 - 🔥[Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Revision 73.
 
 ***
 
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog):
+### Moved to [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog):
 
 - [Aether's Better Loading Screens](https://www.nexusmods.com/baldursgate3/mods/757)
 - Please follow the uninstallation instructions for [Stronger Bosses and Enemies](https://www.nexusmods.com/baldursgate3/mods/782) if you were using it. The collection is moving towards using more Script Extender based difficulty mods which provide more customisation and long-term stability.

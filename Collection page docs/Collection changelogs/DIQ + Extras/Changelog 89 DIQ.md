@@ -4,9 +4,9 @@
 
 ***
 
-**WARNING: For existing playthroughs downloading the **[**DIQ Extras**](https://next.nexusmods.com/baldursgate3/collections/k3zucg)** collection will be required.**
+**WARNING: For existing playthroughs downloading the **[**DIQ Extras**](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg)** collection will be required.**
 
-- Many mods moved to the [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) collection, please view the changelog over there. This is done in the interest of simply providing better curation, much of the cosmetic bloat will be relegated to this additional collection.
+- Many mods moved to the [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) collection, please view the changelog over there. This is done in the interest of simply providing better curation, much of the cosmetic bloat will be relegated to this additional collection.
 
 ***
 
@@ -16,7 +16,7 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [P4 Custom Eye Colours](https://www.nexusmods.com/baldursgate3/mods/423)
 - [P4 Custom Hair Colours Highlights and Greying](https://www.nexusmods.com/baldursgate3/mods/339)
@@ -31,7 +31,7 @@
 
 # Moved 📨
 
-### Moved to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
+### Moved to [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg): 👔
 - [Vanilla (and NPCs) Hair Mixer](https://www.nexusmods.com/baldursgate3/mods/5027) `Vanilla Hair Mixer (No Beards for Elves)`; `NPC Hair Mixer (No Beards for Elves)`
 - [Silver's Hair Mixer](https://www.nexusmods.com/baldursgate3/mods/7731)
 - [NPC Eye Skin and Hair Colours for Tav](https://www.nexusmods.com/baldursgate3/mods/362)

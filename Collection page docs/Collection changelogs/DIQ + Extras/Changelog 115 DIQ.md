@@ -10,7 +10,7 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 The following are redundant and not harmful to remove.
 
@@ -55,7 +55,7 @@ The following are redundant and not harmful to remove.
 - [The Hand of Vecna](https://www.nexusmods.com/baldursgate3/mods/12600)
 - [The Eye of Vecna](https://www.nexusmods.com/baldursgate3/mods/12601)
 - [Really Shadowheart](https://www.nexusmods.com/baldursgate3/mods/11524)
-- [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `Misc Patches`
+- [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `DIQ Misc Patches`
 - [Custom Common Action Patch](https://www.nexusmods.com/baldursgate3/mods/5403) \
   Renamed.
 - [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) `Companion Starting Equipment`; `Nerfs`

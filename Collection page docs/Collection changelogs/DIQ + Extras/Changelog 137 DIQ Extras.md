@@ -1,10 +1,10 @@
-# Patch #8/Hotfix #33 - 🔥[Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Revision 137.
+# Patch #8/Hotfix #33 - 🔥[Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Revision 137.
 
 ### ✅Don't forget to endorse and upvote the collection if you enjoy it! 😘 You can support continued development via my [Ko-fi](https://ko-fi.com/baldursgoonsack)!💖
 
 ***
 
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog): 🗑
+### Moved to [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog): 🗑
 
 - [Malus head and drip](https://www.nexusmods.com/baldursgate3/mods/6447) `Malus head UT version`; `Uv drip more like surgeon's drip`\
   ❗️[Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) recommended for the `Uv drip more like surgeon's drip` file.

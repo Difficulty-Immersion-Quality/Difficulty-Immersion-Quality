@@ -1,12 +1,12 @@
-# Patch #7/Hotfix #27 - 🔥[Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Revision 113.
+# Patch #7/Hotfix #27 - 🔥[Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Revision 113.
 
 ***
 
-- All mods moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) post Patch #7 are marked as "required" files in this download for my own sanity.
+- All mods moved to [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog) post Patch #7 are marked as "required" files in this download for my own sanity.
 
 ***
 
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) from [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv): 🗑
+### Moved to [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog) from [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv): 🗑
 
 - [P4 Patches](https://www.nexusmods.com/baldursgate3/mods/353) `Patch 6 - Patches for CC Races.lsx`.
 - [Lab's Boratory (Misc Mods Collection)](https://www.nexusmods.com/baldursgate3/mods/329) `Wyll's Keyart Armor`.
@@ -19,13 +19,13 @@
 - [Fighter Subclass - Cavalier](https://www.nexusmods.com/baldursgate3/mods/4979)
 - [Harder Bosses on Tactician Difficulty](https://www.nexusmods.com/baldursgate3/mods/10370) `Harder Bosses`; `addon Damage Resistances`.
 
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) from [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 🗑
+### Moved to [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog) from [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg): 🗑
 
 - [Stellar Ponytails - Patch 7 Fix](https://www.nexusmods.com/baldursgate3/mods/12375)
 
 ***
 
-### Mods pending updates for return to [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv):
+### Mods pending updates for return to [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv):
 
 - [Wyll Meets Minsc Fix](https://www.nexusmods.com/baldursgate3/mods/9998) Will be included in Revision 114.
 - [Epilogue Kisses For Wyll](https://www.nexusmods.com/baldursgate3/mods/9550)
@@ -35,6 +35,6 @@
 - [Honour Features Unlocker](https://www.nexusmods.com/baldursgate3/mods/4743) \
   I guess I wouldn't mind seeing this updated too, even if it's not as needed on Patch #7.
 
-### Mods pending updates for return to [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z):
+### Mods pending updates for return to [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z):
 
 - [The Pugilist](https://www.nexusmods.com/baldursgate3/mods/7753)

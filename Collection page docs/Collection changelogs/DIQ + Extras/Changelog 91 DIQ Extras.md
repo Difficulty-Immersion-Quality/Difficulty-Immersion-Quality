@@ -1,4 +1,4 @@
-# Patch #6/Hotfix #25 - 🔥[Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Revision 91.
+# Patch #6/Hotfix #25 - 🔥[Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Revision 91.
 
 ### ✅Don't forget to endorse and upvote the collection if you enjoy it! 😘 You can support continued development via my [Ko-fi](https://ko-fi.com/baldursgoonsack)!💖
 
@@ -14,12 +14,12 @@
 
 ***
 
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog): 🗑
+### Moved to [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog): 🗑
 
 - [Scantily Camp Outfit](https://www.nexusmods.com/baldursgate3/mods/2617) `Optional - Robe of Authority`\
   Included with main file now.
 
-### Moved from [DIQ](https://next.nexusmods.com/baldursgate3/collections/pns4qv) to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
+### Moved from [DIQ](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) to [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg): 👔
 
 - [Basket Full of Equipment. NSFW version](https://www.nexusmods.com/baldursgate3/mods/97)
 - [Basket Equipment to Camp Clothing](https://www.nexusmods.com/baldursgate3/mods/744) \
@@ -30,7 +30,7 @@
 
 - [Dark Consort Outfit](https://www.nexusmods.com/baldursgate3/mods/6329)
 - [Mythral accessories](https://www.nexusmods.com/baldursgate3/mods/9214)
-- [Blossom's Shunned and Forgotten Collection](https://www.nexusmods.com/baldursgate3/mods/8880) `Vol. 2`
+- [Blossom's Shunned and Forgotten Collection](https://www.nexusmods.com/baldursgate3/mods/8880) `Shunned and Forgotten Collection Vol. 2`
 - [Meet Mythral (male gith head)](https://www.nexusmods.com/baldursgate3/mods/9023) `Meet Mythral (Githyanki Ridged Spots)`
 - [Medusae's Muses (Heads for Type 1 Bodies)](https://www.nexusmods.com/baldursgate3/mods/8731)
 

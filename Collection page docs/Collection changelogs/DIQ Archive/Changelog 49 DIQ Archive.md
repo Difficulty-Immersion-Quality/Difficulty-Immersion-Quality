@@ -1,8 +1,8 @@
-# Patch #5/Hotfix #15 - 🔥[Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Revision 49.
+# Patch #5/Hotfix #15 - 🔥[Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Revision 49.
 
 ***
 
-### Moved to archive from [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv):
+### Moved to archive from [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv):
 
 - [Baldur's Gate 3 Mod Fixer](https://www.nexusmods.com/baldursgate3/mods/141) Script Extender handles the recompiling now, and 50,000 other mods have it inbuilt anyway.
 - [True Elf Song Tavern Music Replacer](https://www.nexusmods.com/baldursgate3/mods/1550) Sadly not functional since Patch #5. Just gonna have to play the Dark Alliance tavern music through your web browser while in the Elfsong Tavern lmao.

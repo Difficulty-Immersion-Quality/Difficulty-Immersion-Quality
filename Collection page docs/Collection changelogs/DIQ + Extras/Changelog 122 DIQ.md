@@ -10,7 +10,7 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [Unlocked Unarmed Strike](https://www.nexusmods.com/baldursgate3/mods/1345) \
   No clue what's going on with this mod, but it's not working rn I tried multiple versions. If not updated shortly will likely just make my own.
@@ -33,16 +33,16 @@
 
 # Moved 📨
 
-### Moved to [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) from [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog): 🗑
+### Moved to [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) from [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog): 🗑
 
 - [Scribe - Mouseover Inspector](https://www.nexusmods.com/baldursgate3/mods/9200) \
   Despite the listed SE v21 requirement in BG3MM, and the SE console errors, it's not actually a problem.
 
-### Moved to [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z): 🧙🏻‍♂️
+### Moved to [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z): 🧙🏻‍♂️
 
 - [Lich Feats](https://www.nexusmods.com/baldursgate3/mods/13540)
 
-### Moved to [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) from [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z): 🧙🏻‍♂️
+### Moved to [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) from [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z): 🧙🏻‍♂️
 
 - [Homebrew Spells](https://www.nexusmods.com/baldursgate3/mods/473)
 - [Homebrew Spells Compatibility Patch](https://www.nexusmods.com/baldursgate3/mods/8003)

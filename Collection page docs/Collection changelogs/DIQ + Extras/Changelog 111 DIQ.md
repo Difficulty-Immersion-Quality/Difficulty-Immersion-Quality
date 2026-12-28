@@ -13,7 +13,7 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 The following mods are not safe to remove mid-playthrough:
 
@@ -68,7 +68,7 @@ The following mods are not safe to remove mid-playthrough:
 - [Dragonborn Enhanced - Patch 7](https://www.nexusmods.com/baldursgate3/mods/12064)
 - [Half-Tiefs (Tiefling Horns and Tail for All)](https://www.nexusmods.com/baldursgate3/mods/2538)
 - [Myky's Heads](https://www.nexusmods.com/baldursgate3/mods/11274)
-- [Gale's Wizardly Updo](https://www.nexusmods.com/baldursgate3/mods/3546) `Tav Edition`
+- [Gale's Wizardly Updo](https://www.nexusmods.com/baldursgate3/mods/3546) `Gale's Wizardly Updo - Tav Edition`
 - [Mizora's Horns](https://www.nexusmods.com/baldursgate3/mods/3589)
 - [Astralities' Glow Eyes](https://www.nexusmods.com/baldursgate3/mods/4964) + `UTAV Patch`
 

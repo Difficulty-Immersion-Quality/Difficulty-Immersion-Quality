@@ -12,7 +12,7 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [Initiative Variants](https://www.nexusmods.com/baldursgate3/mods/1247) `D6`\
   for `MCM - A`.
@@ -63,8 +63,8 @@
 
 - [Many More Monsters](https://www.nexusmods.com/baldursgate3/mods/11639)
 - [EasyCheat](https://www.nexusmods.com/baldursgate3/mods/9827)
-- [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `Misc Patches`; `Remove Toggle Corpse Requirements ADPP`
-- [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) `Clothing Patches`; `Nerfs`; `Companion Starting Equipment`
+- [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `DIQ Misc Patches`; `Remove Toggle Corpse Requirements ADPP`
+- [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) `DIQ Clothing Patches`; `Nerfs`; `Companion Starting Equipment`
 - [Goon's Passive Library for Combat Extender](https://www.nexusmods.com/baldursgate3/mods/12834)
 - [Custom Common Action Patch](https://www.nexusmods.com/baldursgate3/mods/5403)
 - [Actual Green-Flame Blade](https://www.nexusmods.com/baldursgate3/mods/2641)

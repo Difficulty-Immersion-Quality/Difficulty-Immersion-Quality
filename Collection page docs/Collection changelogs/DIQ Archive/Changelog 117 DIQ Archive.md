@@ -1,18 +1,18 @@
-# Patch #7/Hotfix #28 - 🔥[Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Revision 117.
+# Patch #7/Hotfix #28 - 🔥[Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Revision 117.
 
 ***
 
-- All mods moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) post Patch #7 are marked as "required" files in this download for my own sanity.
+- All mods moved to [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog) post Patch #7 are marked as "required" files in this download for my own sanity.
 
 ***
 
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) from [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv): 🗑
+### Moved to [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog) from [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv): 🗑
 
 - [Carry Weight Increased - Up To Over 9000](https://www.nexusmods.com/baldursgate3/mods/522) `- - X100 Increase - -`.
 
 ***
 
-### Mods pending updates for return to [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv):
+### Mods pending updates for return to [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv):
 
 - [Epilogue Kisses For Wyll](https://www.nexusmods.com/baldursgate3/mods/9550)
 - [Astarion Kiss Dialogue Fixed](https://www.nexusmods.com/baldursgate3/mods/8471)
@@ -22,6 +22,6 @@
   I guess I wouldn't mind seeing this updated too, even if it's not as needed on Patch #7.
 - [Scribe - Mouseover Inspector](https://www.nexusmods.com/baldursgate3/mods/9200) I'll add it back when SE v21 is the public release.
 
-### Mods pending updates for return to [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z):
+### Mods pending updates for return to [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z):
 
 - [The Pugilist](https://www.nexusmods.com/baldursgate3/mods/7753)

@@ -1,4 +1,4 @@
-# Patch #8/Hotfix #36 - 🔥[Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Revision 145.
+# Patch #8/Hotfix #36 - 🔥[Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Revision 145.
 
 ### ✅Don't forget to endorse and upvote the collection if you enjoy it! 😘 You can support continued development via my [Ko-fi](https://ko-fi.com/baldursgoonsack)!💖
 
@@ -6,11 +6,11 @@
 
 - With Revision 145 of DIQ a higher standard was adopted for head preset inclusions, unfortunately this means many very great pieces had to be removed. I was not aware that it's seemingly not common practice to have custom skeletons for the piercing and beard placements, many authors who have brilliantly sculpted heads also have floating piercings and gaping holes in their beards. Some inclusions might still be hit and miss in spots, but the large majority should have near perfect beard and piercing placements.
 - Thanks to [UT - KAVT - Universal Automatic Patcher (UAP)](https://www.nexusmods.com/baldursgate3/mods/20629) patches and [Unique Tav Custom Appearance](https://www.nexusmods.com/baldursgate3/mods/2754) versions of head presets are no longer needed. To make the list more flexible I have removed all deprecated patches and swapped from UTCA versions of head presets to their base files.
-- Dice were never really in the scope of [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) but I ended up dumping some in here, they've been moved to the main list because it's where they belong. [Dice Roulette](https://www.nexusmods.com/baldursgate3/mods/20857) makes more dice actually cool, and they're some very thematic and well made pieces from [elliegreenart](https://www.nexusmods.com/baldursgate3/users/148115073) besides.
+- Dice were never really in the scope of [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) but I ended up dumping some in here, they've been moved to the main list because it's where they belong. [Dice Roulette](https://www.nexusmods.com/baldursgate3/mods/20857) makes more dice actually cool, and they're some very thematic and well made pieces from [elliegreenart](https://www.nexusmods.com/baldursgate3/users/148115073) besides.
 
 ***
 
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog): 🗑
+### Moved to [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog): 🗑
 
 - [Padmes Vanilla Masc Heads to Other Races](https://www.nexusmods.com/baldursgate3/mods/287) `UT - M_HEL_Head_E_Other_Races`
 - [Poesielibre's Head Experiment](https://www.nexusmods.com/baldursgate3/mods/11962) `Head Experiment Unique Tav Patch`
@@ -90,7 +90,7 @@
   Patreon file.
 - [NPC Visual Overhaul (WIP) - NPC VO](https://www.nexusmods.com/baldursgate3/mods/11373) `NPC_VO_Tav_Armor`
 
-### Moved to [DIQ](https://next.nexusmods.com/baldursgate3/collections/pns4qv): 🧙🏻‍♂️
+### Moved to [DIQ](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv): 🧙🏻‍♂️
 
 - [Stained Glass Dice](https://www.nexusmods.com/baldursgate3/mods/2214) `Stained Glass Dice - Blue`
 - [Selune Dice](https://www.nexusmods.com/baldursgate3/mods/6105)

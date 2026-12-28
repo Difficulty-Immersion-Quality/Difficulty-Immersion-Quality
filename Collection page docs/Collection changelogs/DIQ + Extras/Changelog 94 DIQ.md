@@ -11,7 +11,7 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [Feats Extra](https://www.nexusmods.com/baldursgate3/mods/167) + `Addon_Valdacil`; `ORDERFEATS`\
   **WARNING:** You must remove these feats through respec if they are in use.
@@ -27,7 +27,7 @@
 
 # Moved 📨
 
-### Moved to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
+### Moved to [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg): 👔
 - [Half-Githyanki Heads](https://www.nexusmods.com/baldursgate3/mods/4444)
 - [Leyline Leila's Loops And Swirls Piercing Mod](https://www.nexusmods.com/baldursgate3/mods/5934)
 - [Luneo's Horns](https://www.nexusmods.com/baldursgate3/mods/8084)

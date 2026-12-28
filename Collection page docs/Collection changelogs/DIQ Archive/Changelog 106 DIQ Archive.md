@@ -1,4 +1,4 @@
-# Patch #6/Hotfix #25 - 🔥[Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Revision 106.
+# Patch #6/Hotfix #25 - 🔥[Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Revision 106.
 
 ***
 
@@ -6,7 +6,7 @@
 
 ***
 
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) from [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv): 🗑
+### Moved to [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog) from [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv): 🗑
 
 - [Weapon Skills While Dual Wield](https://www.nexusmods.com/baldursgate3/mods/836) Compatibility issues, I'll be looking at doing my own implementation of mods like this through SE or something.
 - [Purchasable Camp Clothes and Underwear](https://www.nexusmods.com/baldursgate3/mods/1426)
@@ -15,7 +15,7 @@
 - [Monk - Way of the Kensei Subclass Standalone](https://www.nexusmods.com/baldursgate3/mods/3332)
 - [Shadowheart's Tattoos](https://www.nexusmods.com/baldursgate3/mods/6541) `Lighter Version`.
 
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) from Moved to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 🗑
+### Moved to [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog) from Moved to [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg): 🗑
 
 - [Blossom's Unique Presets](https://www.nexusmods.com/baldursgate3/mods/8560) `Vol.1 - Blossom's Unique Presets`.
 - [Blossom's Presets](https://www.nexusmods.com/baldursgate3/mods/8317) `Presets`; `Presets Revamped`.

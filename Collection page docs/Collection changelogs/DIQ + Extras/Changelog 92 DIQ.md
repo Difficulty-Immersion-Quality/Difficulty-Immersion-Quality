@@ -6,13 +6,13 @@
 
 **❗ WARNING: PLEASE read the entire changelog. ❗**
 
-- If you have an existing playthrough, you will likely need to download the [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj). You only need to download the 5 Required files. Don't download Optional (`Recommended`) files. They are still present in the load order.
+- If you have an existing playthrough, you will likely need to download the [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj). You only need to download the 5 Required files. Don't download Optional (`Recommended`) files. They are still present in the load order.
 - [Path of the Giant - Barbarian Subclass](https://www.nexusmods.com/baldursgate3/mods/1806) has also been removed, respec out of this custom subclass prior to updating.
 - **Note:** AMD GPUs, Vulkan and overlay software may interact negatively with mods introducing custom GUI overlays.
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [Goblin Armors](https://www.nexusmods.com/baldursgate3/mods/6879)
 - [Modular Pants and Skirts](https://www.nexusmods.com/baldursgate3/mods/8587)
@@ -34,8 +34,8 @@
 - [Combat Console Commands](https://www.nexusmods.com/baldursgate3/mods/9282)
 - [Immersive Reading](https://www.nexusmods.com/baldursgate3/mods/7704)
 - [Tadpole Dialogue Without Resting](https://www.nexusmods.com/baldursgate3/mods/2162) \
-  Back from the [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj).
-- [Remove Broken Objects](https://www.nexusmods.com/baldursgate3/mods/6627) `(Spell)`
+  Back from the [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj).
+- [Remove Broken Objects](https://www.nexusmods.com/baldursgate3/mods/6627) `Remove Broken Objects (Spell)`
 - [Gale Edits - Piercings and Beard](https://www.nexusmods.com/baldursgate3/mods/9372) `Gale Edit`; `Gale beard fix`
 - [5e Path of the Giant - Barbarian Subclasss](https://www.nexusmods.com/baldursgate3/mods/8037)
 
@@ -79,7 +79,7 @@
   Formerly just *Longbows*.
 - [Piercing Improvement - Physics](https://www.nexusmods.com/baldursgate3/mods/6705)
 - [LVNDR's makeup and tattoo colours](https://www.nexusmods.com/baldursgate3/mods/5292)
-- [Ghouls Customization Compendium](https://www.nexusmods.com/baldursgate3/mods/2409) + `Unique Tav Patch`
+- [Ghouls Customization Compendium](https://www.nexusmods.com/baldursgate3/mods/2409) + `Ghouls Customization Compendium - Unique Tav Patch`
 - [Jerinski's Masc Gith Heads](https://www.nexusmods.com/baldursgate3/mods/4648)
 - [Lydia's Heads](https://www.nexusmods.com/baldursgate3/mods/5706)
 - [Tav's Hair Salon](https://www.nexusmods.com/baldursgate3/mods/213)

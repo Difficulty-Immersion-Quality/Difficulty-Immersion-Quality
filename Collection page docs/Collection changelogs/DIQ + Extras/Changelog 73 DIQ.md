@@ -12,7 +12,7 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - With the removal of [Fizbans Treasury of Dragons - Dragonborn](https://www.nexusmods.com/baldursgate3/mods/1793) current playthrough Dragonborn saves will likely not function. Please continue using the mod if needed.
 - [Difficulty Plus](https://www.nexusmods.com/baldursgate3/mods/2515) \

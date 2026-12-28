@@ -14,11 +14,11 @@ This revision boasts a 6k line overhaul made by myself and Cahoot; of every huma
 - Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.com/invite/baldursgoonsacks).
 - Use Mod Uninstaller on the following prior to updating:\
   [Countdown to Ceremorphosis](https://www.nexusmods.com/baldursgate3/mods/14672) (Was optional)\
-  [Camp Pants](https://www.nexusmods.com/baldursgate3/mods/4437) (If not using [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg))
+  [Camp Pants](https://www.nexusmods.com/baldursgate3/mods/4437) (If not using [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg))
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [Everybody Dyes Unlimited Dyeing](https://www.nexusmods.com/baldursgate3/mods/936) \
   Redundant.
@@ -51,7 +51,7 @@ This revision boasts a 6k line overhaul made by myself and Cahoot; of every huma
   Integrated in my own patches.
 - Item and Spell Bug Fixes - Mod.io Broken links after 1 week, not really needed anyway.
 
-### Moved from [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z): 🗑
+### Moved from [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z): 🗑
 
 - [Dark Ranger](https://www.nexusmods.com/baldursgate3/mods/8082) \
   Replaced by [Umbral Archer - Ranger subclass](https://www.nexusmods.com/baldursgate3/mods/14971).
@@ -60,7 +60,7 @@ This revision boasts a 6k line overhaul made by myself and Cahoot; of every huma
 
 # Moved 📨
 
-### Moved to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
+### Moved to [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg): 👔
 
 - [Camp Pants - Item Shipment Framework](https://www.nexusmods.com/baldursgate3/mods/4437)
 

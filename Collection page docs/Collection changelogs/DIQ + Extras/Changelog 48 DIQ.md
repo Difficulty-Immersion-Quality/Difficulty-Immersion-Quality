@@ -9,12 +9,12 @@
 - You will probably have to hit "Randomise Appearance" to change your character's appearance through the mirror. Adding beards to elves caused the crash.
 - If you're having problems with extra attacks not triggering correctly you can remove [Extra Attack Compatibility (EAC)](https://www.nexusmods.com/baldursgate3/mods/1981) or toggle Lethal Attacks off and on again constantly.
 - You will have to use the "-continueGame" launch parameter to load your game. You can enter this into your Steam/GOG/BG3MM launch settings, instructions in the [Discord](https://discord.com/invite/baldursgoonsacks) under **"Troubleshooting"** in the thread **"Loading save with missing mods"**.
-- Some mods moved to [The DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj).
+- Some mods moved to [The DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj).
 - I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING MODS TO LEVEL 1 BARBARIAN/FIGHTER/ROGUE PRIOR TO UPDATING! If you do not you may crash on loading in at worst, at best other issues may arise, or you simply won't have access to new features.
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [More Penises](https://www.nexusmods.com/baldursgate3/mods/3560) + `Smoother Penises`\
   Physics not currently supported, and the textures are bugged out.

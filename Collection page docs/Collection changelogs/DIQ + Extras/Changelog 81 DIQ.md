@@ -10,7 +10,7 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [Tooltip Fixes](https://www.nexusmods.com/baldursgate3/mods/1742) \
   Redundant/misleading tooltips.
@@ -29,10 +29,10 @@
 - [Elven Weaponry - Phoenix and Valkyrie](https://www.nexusmods.com/baldursgate3/mods/6923)
 - [Elven Weaponry - Dryad](https://www.nexusmods.com/baldursgate3/mods/7405)
 - [JWL Deck of Many Things](https://www.nexusmods.com/baldursgate3/mods/7820)
-- [Vivid Landscapes - Water - 2k-4k-Best Performance](https://www.nexusmods.com/baldursgate3/mods/7421) `Rough Sea - Best Performance`\
+- [Vivid Landscapes - Water - 2k-4k-Best Performance](https://www.nexusmods.com/baldursgate3/mods/7421) `Vivid Landscapes - Rough Sea - Best Performance`\
   No longer included in the main file.
 - [Baldurian Beauty](https://www.nexusmods.com/baldursgate3/mods/7812)
-- [Silver's Hair Mixer](https://www.nexusmods.com/baldursgate3/mods/7731) `Horns Slot`
+- [Silver's Hair Mixer](https://www.nexusmods.com/baldursgate3/mods/7731) `Silver's Hair Mixer - Horns Slot`
 - [Silver's Hair Pack 2](https://www.nexusmods.com/baldursgate3/mods/7160)
 - [Ghouls Simple Braid and Ponytail Hairstyle](https://www.nexusmods.com/baldursgate3/mods/6679)
 

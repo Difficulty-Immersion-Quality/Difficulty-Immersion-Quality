@@ -1,4 +1,4 @@
-# Patch #8/Hotfix #33 - 🔥[Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Revision 136.
+# Patch #8/Hotfix #33 - 🔥[Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Revision 136.
 
 ***
 
@@ -6,7 +6,7 @@
 
 ***
 
-### Moved from [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv): 🗑
+### Moved from [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv): 🗑
 
 - [ImpUI (ImprovedUI)](https://www.nexusmods.com/baldursgate3/mods/366) Replaced by [ImpUI\_P8\_Fork (ImprovedUI)](https://www.nexusmods.com/baldursgate3/mods/16649).
 - [Mod Manager Fixes and Tweaks](https://www.nexusmods.com/baldursgate3/mods/11954)
@@ -94,7 +94,7 @@
 - [Compatibility Framework Subclass Patches](https://www.nexusmods.com/baldursgate3/mods/6996)
 - [Luma's Mod Index](https://www.nexusmods.com/baldursgate3/mods/6314) `DIQ Wizard Patch 1.1.0`.
 
-### Moved from [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z): 🗑
+### Moved from [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z): 🗑
 
 - [Bloodletter - a rogue sublcass](https://www.nexusmods.com/baldursgate3/mods/5018)
 - [The Investigator](https://www.nexusmods.com/baldursgate3/mods/12687)

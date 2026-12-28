@@ -1,8 +1,8 @@
-# Patch #6/Hotfix #20 - 🔥[Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Revision 77.
+# Patch #6/Hotfix #20 - 🔥[Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Revision 77.
 
 ***
 
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog):
+### Moved to [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog):
 
 - [Samurai Fighter Subclass (Release ready)](https://www.nexusmods.com/baldursgate3/mods/2245) Respec out of this class.
 - [Custom Subclass Icon and Compatibility Framework Fixes](https://www.nexusmods.com/baldursgate3/mods/4117) `Rune Knight - Level 12 Version`. Respec out of this class.

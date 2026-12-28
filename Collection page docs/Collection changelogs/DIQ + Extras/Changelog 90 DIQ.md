@@ -6,9 +6,9 @@
 
 **❗ WARNING: ❗**
 
-**For existing playthroughs downloading the **[**DIQ Extras**](https://next.nexusmods.com/baldursgate3/collections/k3zucg)** collection will be required.**
+**For existing playthroughs downloading the **[**DIQ Extras**](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg)** collection will be required.**
 
-- Many mods moved to the [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) collection, please view the changelog over there. This is done in the interest of simply providing better curation, much of the cosmetic bloat will be relegated to this additional collection.
+- Many mods moved to the [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) collection, please view the changelog over there. This is done in the interest of simply providing better curation, much of the cosmetic bloat will be relegated to this additional collection.
 
 ***
 
@@ -18,16 +18,16 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [Triss DLC Gown for Mystra](https://www.nexusmods.com/baldursgate3/mods/6228) \
-  I've got something slightly more dope in the oven that would conflict with this, also the outfit for this mod was moved to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg).
+  I've got something slightly more dope in the oven that would conflict with this, also the outfit for this mod was moved to [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg).
 
 ***
 
 # Moved 📨
 
-### Moved to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
+### Moved to [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg): 👔
 
 - [Ellian's trinkets (camp version)](https://www.nexusmods.com/baldursgate3/mods/1209)
 - [Box of necklaces](https://www.nexusmods.com/baldursgate3/mods/7748)

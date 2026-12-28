@@ -1,4 +1,4 @@
-# Patch #6/Hotfix #25 - 🔥[Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Revision 90.
+# Patch #6/Hotfix #25 - 🔥[Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Revision 90.
 
 ### ✅Don't forget to endorse and upvote the collection if you enjoy it! 😘 You can support continued development via my [Ko-fi](https://ko-fi.com/baldursgoonsack)!💖
 
@@ -14,12 +14,12 @@
 
 ***
 
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog): 🗑
+### Moved to [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog): 🗑
 
 - [Engravings hair](https://www.nexusmods.com/baldursgate3/mods/8933) \
   I accidentally added this without realising it used the beard slot for a bang option. Using the beard slot for elves causes a CTD on randomising appearance.
 
-### Moved from [DIQ](https://next.nexusmods.com/baldursgate3/collections/pns4qv) to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
+### Moved from [DIQ](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) to [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg): 👔
 
 - [Ellian's trinkets (camp version)](https://www.nexusmods.com/baldursgate3/mods/1209)
 - [Box of necklaces](https://www.nexusmods.com/baldursgate3/mods/7748)

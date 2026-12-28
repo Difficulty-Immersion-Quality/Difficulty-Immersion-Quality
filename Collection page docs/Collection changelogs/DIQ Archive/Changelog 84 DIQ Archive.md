@@ -1,8 +1,8 @@
-# Patch #6/Hotfix #22 - 🔥[Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Revision 84.
+# Patch #6/Hotfix #22 - 🔥[Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Revision 84.
 
 ***
 
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog):
+### Moved to [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog):
 
 - **21** custom head preset files have been removed, due to not having UTAV compatible versions.
 - [Send Wares To Trader](https://www.nexusmods.com/baldursgate3/mods/6540) Redundant.

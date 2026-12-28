@@ -10,6 +10,6 @@
 
 # Moved 📨
 
-### Moved from [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) to [DIQ](https://next.nexusmods.com/baldursgate3/collections/pns4qv): 🧙🏻‍♂️
+### Moved from [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) to [DIQ](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv): 🧙🏻‍♂️
 
 - [Crazy Color pack](https://www.nexusmods.com/baldursgate3/mods/12868)&#x20;

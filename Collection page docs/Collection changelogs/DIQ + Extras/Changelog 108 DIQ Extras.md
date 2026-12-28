@@ -1,10 +1,10 @@
-# Patch #7 - 🔥[Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Revision 108.
+# Patch #7 - 🔥[Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Revision 108.
 
 ### ✅Don't forget to endorse and upvote the collection if you enjoy it! 😘 You can support continued development via my [Ko-fi](https://ko-fi.com/baldursgoonsack)!💖
 
 ***
 
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog): 🗑
+### Moved to [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog): 🗑
 
 - [Mantis' Face Preset Collections](https://www.nexusmods.com/baldursgate3/mods/11456) `Fantasy Presets`\
   This is temporary until the file is fixed.
@@ -13,7 +13,7 @@
 
 - [Crescent Brother Dice - Commission](https://www.nexusmods.com/baldursgate3/mods/11988)
 - [Basket Full of Equipment - Barefoot Sound Fix](https://www.nexusmods.com/baldursgate3/mods/12067)
-- [Clothing Physics Repair Patch For Mix armour(patch 7)](https://www.nexusmods.com/baldursgate3/mods/12141) `Mix armour`; `Mix armour II`
+- [Clothing Physics Repair Patch For Mix armour(patch 7)](https://www.nexusmods.com/baldursgate3/mods/12141) `Clothing Physics Repair Patch For Mix armour`; `Clothing Physics Repair Patch For Mix armour II`
 - [FurryTails - Fluffy Animal Tail Collection](https://www.nexusmods.com/baldursgate3/mods/12083)
 
 ### Updated: ✅

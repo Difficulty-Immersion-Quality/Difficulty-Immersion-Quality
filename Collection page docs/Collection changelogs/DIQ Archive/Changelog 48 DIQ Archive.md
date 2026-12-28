@@ -1,4 +1,4 @@
-# Patch #5/Hotfix #14 - 🔥[Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Revision 48.
+# Patch #5/Hotfix #14 - 🔥[Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Revision 48.
 
 ***
 
@@ -8,7 +8,7 @@ Immersive AI is dead and gone, the dummy file [Uninstall Immersive AI](https://w
 
 - [Monk 5e Adjustments](https://www.nexusmods.com/baldursgate3/mods/1411) + `Alt Monk 5e Adj Patch`
 
-### Moved from [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv):
+### Moved from [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv):
 
 - [More Penises](https://www.nexusmods.com/baldursgate3/mods/3560) + `Smoother Penises`\
   Physics not currently supported, and the textures are bugged out.
@@ -27,7 +27,7 @@ Immersive AI is dead and gone, the dummy file [Uninstall Immersive AI](https://w
 - [Tav's Hair Mixer](https://www.nexusmods.com/baldursgate3/mods/3854) \
   The latest version is not included, this is 1.3 not 2.0. As that's what was in the collection previously.
 
-### Added back to [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv):
+### Added back to [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv):
 
 - [Ellian's heads](https://www.nexusmods.com/baldursgate3/mods/2939) \
   Updated and made public on Nexus again.

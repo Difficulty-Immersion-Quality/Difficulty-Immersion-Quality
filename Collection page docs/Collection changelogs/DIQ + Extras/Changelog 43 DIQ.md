@@ -8,9 +8,9 @@
 
 [Discord](https://discord.com/invite/baldursgoonsacks)
 
-For the sake of sorting the optional mods and make it very clear which mods are staying in the collection long term I've created an additional collection, [The DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj). This is where you'll get mods you require for existing playthroughs, while making it easy to recognise what you do not want for fresh playthroughs.
+For the sake of sorting the optional mods and make it very clear which mods are staying in the collection long term I've created an additional collection, [The DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj). This is where you'll get mods you require for existing playthroughs, while making it easy to recognise what you do not want for fresh playthroughs.
 
-If you're an on an existing playthrough please go download [The DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj), all of the mods are optional so you can just grab the mods already existing in your save. The mods are all still included in the load order, so you just select "remove all missing" in BG3MM like usual and everything will be sorted.
+If you're an on an existing playthrough please go download [The DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj), all of the mods are optional so you can just grab the mods already existing in your save. The mods are all still included in the load order, so you just select "remove all missing" in BG3MM like usual and everything will be sorted.
 
 If you for some reason do not know if any of those mods are baked into your save, attempting to load your save will make that very obvious as it will say what is missing.
 
@@ -18,7 +18,7 @@ Basically all of you will have [Bags Bags Bags](https://www.nexusmods.com/baldur
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [Bag of Camper's Inventories](https://www.nexusmods.com/baldursgate3/mods/3032) \
   Archived on Nexus.

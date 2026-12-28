@@ -7,7 +7,7 @@
 [Discord](https://discord.com/invite/baldursgoonsacks)
 
 - **If you're on Revision 52 or older please read all changelogs before attempting to update**, per the updating instructions.
-- Many mods from the [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj) are no longer included in the load order. Please refer to older load orders for correct placements, if you are using these mods for any reason. Only **Bag of Camper's Inventories** is unable to be removed mid-game, and is still present in the LO along with [Bags Bags Bags](https://www.nexusmods.com/baldursgate3/mods/880).
+- Many mods from the [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj) are no longer included in the load order. Please refer to older load orders for correct placements, if you are using these mods for any reason. Only **Bag of Camper's Inventories** is unable to be removed mid-game, and is still present in the LO along with [Bags Bags Bags](https://www.nexusmods.com/baldursgate3/mods/880).
 - [Faces of Faerun](https://www.nexusmods.com/baldursgate3/mods/429) May show as missing upon loading, don't worry about it!
 - [Vanilla Equipment Overhaul](https://www.nexusmods.com/baldursgate3/mods/5312) Is now 2 files, and compatible with [Equipment Library](https://www.nexusmods.com/baldursgate3/mods/2398). Please continue using [Vanilla Weapon overhaul](https://www.nexusmods.com/baldursgate3/mods/3114) as needed instead, refer to Revision 53 changelog for information on that.
 - I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARBARIAN/FIGHTER/ROGUE **PRIOR TO UPDATING**!\
@@ -20,7 +20,7 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [Plus UI](https://www.nexusmods.com/baldursgate3/mods/4273) `High Resolution Icons Lite`\
   Redundant.

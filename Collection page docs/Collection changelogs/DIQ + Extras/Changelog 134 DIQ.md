@@ -11,7 +11,7 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [Bloodless Begone](https://www.nexusmods.com/baldursgate3/mods/4520) `Love Bite NoFX`\
   Redundant, included my own edits in DIQ Misc Patches.

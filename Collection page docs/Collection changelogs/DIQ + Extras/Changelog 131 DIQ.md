@@ -12,7 +12,7 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [Tutorial Chest Summoning](https://www.nexusmods.com/baldursgate3/mods/457) \
   It's been associated with error code 222, when large amount of items are put in/taken out over time. It can cook a save, or that's what seems to be happening anyway.
@@ -46,7 +46,7 @@
 - [Odds and Ends for Lani](https://www.nexusmods.com/baldursgate3/mods/14041) `Draconic Scales`\
   Replaced with a 4k version.
 
-### Moved from [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z): 🗑
+### Moved from [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z): 🗑
 
 - [Titan's Grip Feat](https://www.nexusmods.com/baldursgate3/mods/12712) \
   Wrecks 2h animations.
@@ -55,12 +55,12 @@
 
 # Moved 📨
 
-### Moved to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
+### Moved to [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg): 👔
 
 - [Bloodmoon Armour Set](https://www.nexusmods.com/baldursgate3/mods/11493) \
   Accidentally placed in the main list last revision.
 
-### Moved to [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z): 🧙🏻‍♂️
+### Moved to [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z): 🧙🏻‍♂️
 
 - [Blackguard](https://www.nexusmods.com/baldursgate3/mods/6612)
 - [Unholy Smite - Empowering Oathbreakers (And Other Paladin Subclasses)](https://www.nexusmods.com/baldursgate3/mods/7609) `Unholy Smite - For Blackguard`
@@ -75,7 +75,7 @@
 - [Rage and Resilience - Barbarian Equipment](https://www.nexusmods.com/baldursgate3/mods/14744)
 - [Aura of Murder Rebalanced (Bhaalist Armour and Bhaalist Cultists)](https://www.nexusmods.com/baldursgate3/mods/14890)
 - [Impactful Backgrounds](https://www.nexusmods.com/baldursgate3/mods/8941)
-- [JWL Histories and Occupations for Patch 7](https://www.nexusmods.com/baldursgate3/mods/14867) `Plus`\
+- [JWL Histories and Occupations for Patch 7](https://www.nexusmods.com/baldursgate3/mods/14867) `JWL Histories and Occupations Plus`\
   + `No ASI Patch`.
 - [Veenab Homebrew and 5e Spells](https://www.nexusmods.com/baldursgate3/mods/14824) \
   All files.

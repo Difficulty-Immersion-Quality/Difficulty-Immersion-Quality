@@ -15,7 +15,7 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [Teleport Party To You Spell](https://www.nexusmods.com/baldursgate3/mods/2149) \
   replaced by [Ziphop - Teleport My Characters](https://www.nexusmods.com/baldursgate3/mods/15407)
@@ -36,7 +36,7 @@
 - [Grit and Glory - Injuries Exhaustion and Madness - MCM](https://www.nexusmods.com/baldursgate3/mods/14863) `Injuries - JWL Discordant Instruments Patch`\
   I've got this bundled in the DIQ Misc Patches, just one less download.
 
-### Moved from [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z): 🗑
+### Moved from [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z): 🗑
 
 - [Spellsword Class (formerly Vanguard) - Arcane Martial Half-Caster - Version 5.6](https://www.nexusmods.com/baldursgate3/mods/3686) + `Spellsword and 5e Spells`\
   Overwrites too much stuff, I refuse to patch it all in when I know using Script Extender or other means would make this a non-problem.
@@ -49,13 +49,13 @@
 - [Ultimate NPC Stat Overhaul](https://www.nexusmods.com/baldursgate3/mods/15535) \
   Now officially released on its own page!
 - [Goon's Spell Overhaul](https://www.nexusmods.com/baldursgate3/mods/15481)
-- [Hardcore Healing Potions](https://www.nexusmods.com/baldursgate3/mods/15391) + `Treasure Tables`
+- [Hardcore Healing Potions](https://www.nexusmods.com/baldursgate3/mods/15391) + `Hardcore Healing Potions - Treasure Tables`
 - [Slightly Deadlier Slayer](https://www.nexusmods.com/baldursgate3/mods/4990) `2025 Slightly Deadlier Slayer fixes`
 - [Astarion's pre-patch 4 restored skin](https://www.nexusmods.com/baldursgate3/mods/3973)
 - [No Abs Gale - Works with Patch 7](https://www.nexusmods.com/baldursgate3/mods/12771)
 - [Such a Tease - Ornamented (a Raphael redressing mod)](https://www.nexusmods.com/baldursgate3/mods/13218)
 - [Vampire Eyes - No Glow](https://www.nexusmods.com/baldursgate3/mods/5198)
-- [The Ruffian - A Strength Rogue](https://www.nexusmods.com/baldursgate3/mods/13512) `Grappling Framework Extension`
+- [The Ruffian - A Strength Rogue](https://www.nexusmods.com/baldursgate3/mods/13512) `The Ruffian - Grappling Framework Extension`
 - [Bane's Cane - A Cane Weapon For Archduke Gortash](https://www.nexusmods.com/baldursgate3/mods/15360)
 - [Markoheshkir Expanded](https://www.nexusmods.com/baldursgate3/mods/15396)
 - [Ziphop - Teleport My Characters](https://www.nexusmods.com/baldursgate3/mods/15407)

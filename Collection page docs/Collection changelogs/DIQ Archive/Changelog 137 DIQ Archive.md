@@ -1,4 +1,4 @@
-# Patch #8/Hotfix #33 - 🔥[Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Revision 137.
+# Patch #8/Hotfix #33 - 🔥[Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Revision 137.
 
 ***
 
@@ -6,7 +6,7 @@
 
 ***
 
-### Moved from [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv): 🗑
+### Moved from [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv): 🗑
 
 - [Damage Preview 2](https://www.nexusmods.com/baldursgate3/mods/4137)
 - [SNEKUI (add Sneak Attack Charges to the player HUD and UI) (Patch 6 only)](https://www.nexusmods.com/baldursgate3/mods/8973)
@@ -55,7 +55,7 @@
   If your guardian is a dragonborn you probably ought to keep this for the duration of your playthrough.
 - [Moonrise Towers Tadpole Cargo Dialogue Bug Fix](https://www.nexusmods.com/baldursgate3/mods/8015)
 
-### Moved from [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z): 🗑
+### Moved from [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z): 🗑
 
 - [The Fathomless Patron for Warlock](https://www.nexusmods.com/baldursgate3/mods/2724) + `FathomlessPlunge(6.0.0)`.
 - [The Genie Patron for Warlock](https://www.nexusmods.com/baldursgate3/mods/2895) + `GenieWarlock_ToggledWrath(1.0.0)`.

@@ -74,7 +74,7 @@
 - [Fancy noble gear](https://www.nexusmods.com/baldursgate3/mods/5397)
 - [Secret Scrolls for 5e Spells](https://www.nexusmods.com/baldursgate3/mods/2145)
 - [JWL Deck of Many Things](https://www.nexusmods.com/baldursgate3/mods/7820)
-- [Patches for CC Mods](https://www.nexusmods.com/baldursgate3/mods/353) `Races` & `VFX`
+- [Patches for CC Mods](https://www.nexusmods.com/baldursgate3/mods/353) `Patch 7 or 8 - Patches for CC Races` & `VFX`
 - [Unique Tav Custom Appearance](https://www.nexusmods.com/baldursgate3/mods/2754) `PAK`
 - [P4 Custom Eye Colours](https://www.nexusmods.com/baldursgate3/mods/423)
 - [Demon Eyes - Eye Color Collection](https://www.nexusmods.com/baldursgate3/mods/4974)

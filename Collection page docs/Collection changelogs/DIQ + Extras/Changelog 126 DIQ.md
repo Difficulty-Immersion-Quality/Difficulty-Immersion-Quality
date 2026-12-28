@@ -10,7 +10,7 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [Fully Edited Level -2- Last Light Inn camp V1 RED with a tent for Tav](https://www.nexusmods.com/baldursgate3/mods/13990)
 - [Fully Edited Level -1- Elfsong camp with separated beds and night-day cycle](https://www.nexusmods.com/baldursgate3/mods/13786)
@@ -21,10 +21,10 @@
 
 # Moved 📨
 
-### Moved to [DIQ Armoury](https://next.nexusmods.com/baldursgate3/collections/y7cdjf): ⚔️
+### Moved to [DIQ Armoury](https://www.nexusmods.com/games/baldursgate3/collections/y7cdjf): ⚔️
 
 - [Randomized Equipment Loot](https://www.nexusmods.com/baldursgate3/mods/6326) \
-  If you're not using [DIQ Armoury](https://next.nexusmods.com/baldursgate3/collections/y7cdjf?tab=changelog) you have to use Mod Uninstaller on the following mods when updating mid-playthrough.
+  If you're not using [DIQ Armoury](https://www.nexusmods.com/games/baldursgate3/collections/y7cdjf?tab=changelog) you have to use Mod Uninstaller on the following mods when updating mid-playthrough.
 - [Ancient Jewelry](https://www.nexusmods.com/baldursgate3/mods/1425)
 - [Ancient Weaponry](https://www.nexusmods.com/baldursgate3/mods/4584)
 - [Master's Cloaks](https://www.nexusmods.com/baldursgate3/mods/3537)

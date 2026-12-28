@@ -8,11 +8,11 @@
 - Oopsy! Some files from revision 103 are now optional as intended. If your lady characters grew beards this is why.
 - Configs updated to include longer timers for [Infinite Turn Fix](https://www.nexusmods.com/baldursgate3/mods/11440).\
   Get them and the load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.gg/baldursgoonsacks), as always.
-- Old [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj) files are all removed from the load order.
+- Old [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj) files are all removed from the load order.
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [Trashcan](https://www.nexusmods.com/baldursgate3/mods/2974) \
   Use [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) to remove it from your save.
@@ -21,9 +21,9 @@
 
 # Moved 📨
 
-### Moved to [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z): 🧙🏻‍♂️
+### Moved to [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z): 🧙🏻‍♂️
 
-- Basically all of [Kharneth](https://next.nexusmods.com/profile/kharneth/mods?gameId=3474)'s mods (Elven Weaponry etc.) are being moved. You will need this addon collection for existing saves, otherwise use [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) to remove them all. (Transmogged items will not be uninstalled properly.)
+- Basically all of [Kharneth](https://www.nexusmods.com/profile/kharneth/mods?gameId=3474)'s mods (Elven Weaponry etc.) are being moved. You will need this addon collection for existing saves, otherwise use [Mod Uninstaller](https://www.nexusmods.com/baldursgate3/mods/9701) to remove them all. (Transmogged items will not be uninstalled properly.)
 - [Elven Weaponry - Smithing Kit](https://www.nexusmods.com/baldursgate3/mods/4549) `Elven_Weaponry_Smithing_Kit`
 - [Elven Weaponry - Longbows and Quivers](https://www.nexusmods.com/baldursgate3/mods/4246) + `Remove Keen Eye`
 - [Elven Weaponry - Wands](https://www.nexusmods.com/baldursgate3/mods/5458) + `Remove ASI`
@@ -100,12 +100,12 @@
 - [Multiclass Preferred Casting Ability Fix](https://www.nexusmods.com/baldursgate3/mods/10209)
 - [Vivid Landscapes - Fire and Ashes](https://www.nexusmods.com/baldursgate3/mods/11520) `1k`
 - [Scroll Casting Revised](https://www.nexusmods.com/baldursgate3/mods/10027)
-- [Myky's Heads](https://www.nexusmods.com/baldursgate3/mods/11274) + `Unique Tav Patch`
+- [Myky's Heads](https://www.nexusmods.com/baldursgate3/mods/11274) + `Myky's Heads - Unique Tav Patch`
 - [Em's Custom Hair Pack 1](https://www.nexusmods.com/baldursgate3/mods/5099)
 - [Em's Custom Hair Pack 2](https://www.nexusmods.com/baldursgate3/mods/5611)
 - [AahzLib](https://www.nexusmods.com/baldursgate3/mods/9832)
 
 ### Updated optional mods: 🔧
 
-- [Vivid Landscapes - Fire and Ashes](https://www.nexusmods.com/baldursgate3/mods/11520) `4k`
+- [Vivid Landscapes - Fire and Ashes](https://www.nexusmods.com/baldursgate3/mods/11520) `Vivid Landscapes - Fire and Ashes 4k`
 - [EasyCheat with in-game UI (MCM)(SE)](https://www.nexusmods.com/baldursgate3/mods/9827)

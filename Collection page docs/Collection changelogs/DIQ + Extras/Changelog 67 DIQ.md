@@ -11,7 +11,7 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [Remove VFX from Shadowcurse Protection Buffs](https://www.nexusmods.com/baldursgate3/mods/5435) \
   Redundant.
@@ -36,7 +36,7 @@
 - [Familiar Casting and Fixes](https://www.nexusmods.com/baldursgate3/mods/6149) \
   + `Help via Familiar` & `Wildfire Druid Support`.
 - [War Caster (2014 and UA2)](https://www.nexusmods.com/baldursgate3/mods/5822) `More Upcasting`
-- [Compatibility Framework Mods - Repertoire of Random Requests](https://www.nexusmods.com/baldursgate3/mods/5862) `Tasha's Mind Whip for Warlocks`
+- [Compatibility Framework Mods - Repertoire of Random Requests](https://www.nexusmods.com/baldursgate3/mods/5862) `Spell List - Tasha's Mind Whip for Warlocks`
 - [Auto Lockpicking](https://www.nexusmods.com/baldursgate3/mods/6188)
 - [Auto Send Food To Camp](https://www.nexusmods.com/baldursgate3/mods/6086)
 - [Shar Deity (With Restored Cut Dialogue)](https://www.nexusmods.com/baldursgate3/mods/6198)
@@ -44,7 +44,7 @@
 - [Coralie - A Head Preset](https://www.nexusmods.com/baldursgate3/mods/6156)
 - [Kylin's Heads](https://www.nexusmods.com/baldursgate3/mods/6148)
 - [Patches for CC Mods](https://www.nexusmods.com/baldursgate3/mods/353) `Half Tief Modded Races Tail Patch`
-- [Dragon Dice Set](https://www.nexusmods.com/baldursgate3/mods/1408) `Fairy Bronze`
+- [Dragon Dice Set](https://www.nexusmods.com/baldursgate3/mods/1408) `Dragon Dice - Fairy Bronze`
 
 ### Added to optional mods: 💯
 

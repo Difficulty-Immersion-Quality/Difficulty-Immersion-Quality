@@ -9,7 +9,7 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [Tav's tent in Act II Camp - Last Light (Haven Beach)](https://www.nexusmods.com/baldursgate3/mods/12846) \
   **WARNING:** If you've loaded this camp in your playthrough keep this mod installed, it won't harm you to keep it for the duration of the playthrough.
@@ -31,11 +31,11 @@
 
 # Moved 📨
 
-### Moved to [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z): 🧙🏻‍♂️
+### Moved to [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z): 🧙🏻‍♂️
 
 - [Asgorath Chaos Sorcerer - Subclass](https://www.nexusmods.com/baldursgate3/mods/5979)
 - [Elemental Spells - Chromatic Spells](https://www.nexusmods.com/baldursgate3/mods/4751) \
-  Has items, use Mod Uninstaller if not using [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z).
+  Has items, use Mod Uninstaller if not using [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z).
 - [Eldritch Blast Overhaul (Scarlet Warlock)](https://www.nexusmods.com/baldursgate3/mods/1462)
 
 ### Moved to optional mods: 💯
@@ -103,7 +103,7 @@
 - [Fade's Equipment Distribution (FED)](https://www.nexusmods.com/baldursgate3/mods/13824) Swapped to SE.
 - [Beast and Bow - Ranger Equipment](https://www.nexusmods.com/baldursgate3/mods/12016)
 - [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) + `Nerfs`
-- [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `Misc Patches`
+- [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `DIQ Misc Patches`
 - [Goon's Passive Library for Combat Extender](https://www.nexusmods.com/baldursgate3/mods/12834)
 - [Myky's Heads](https://www.nexusmods.com/baldursgate3/mods/11274) + `UTAV Patch`
 - [hijimare hairs](https://www.nexusmods.com/baldursgate3/mods/13881)

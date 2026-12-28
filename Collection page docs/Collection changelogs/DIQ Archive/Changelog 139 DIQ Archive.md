@@ -1,4 +1,4 @@
-# Patch #8/Hotfix #34 - 🔥[Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Revision 139.
+# Patch #8/Hotfix #34 - 🔥[Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Revision 139.
 
 ***
 
@@ -48,7 +48,7 @@
 ### UI:
 
 - [Waiting With Style - AIMRYAX Loading Screen Overhaul](https://www.nexusmods.com/baldursgate3/mods/10713) `Waiting With Style - Base Edition`.\
-  Swapped to [Immersive Loading Screens](https://www.nexusmods.com/baldursgate3/mods/1758) `With Vignette`.
+  Swapped to [Immersive Loading Screens](https://www.nexusmods.com/baldursgate3/mods/1758) `Immersive Loading Screens - With Vignette`.
 
 ### Visuals:
 

@@ -9,7 +9,7 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [Wyll's True Bloodstone Eye](https://www.nexusmods.com/baldursgate3/mods/5636) \
   Version A replaced by version C.
@@ -28,7 +28,7 @@
 - [Cannibal's Vitality](https://www.nexusmods.com/baldursgate3/mods/14341)
 - [Myshka Comes To Camp](https://www.nexusmods.com/baldursgate3/mods/6126)
 - [Bulky Dwarf Heads](https://www.nexusmods.com/baldursgate3/mods/3921)
-- [Wyll's True Bloodstone Eye](https://www.nexusmods.com/baldursgate3/mods/5636) `C`
+- [Wyll's True Bloodstone Eye](https://www.nexusmods.com/baldursgate3/mods/5636) `Sending Stone Wyll C`
 - [More Abs Lae'zel](https://www.nexusmods.com/baldursgate3/mods/13592)
 - [No Helmet Hair or Baldness for Headwear (Hats - Hoods - Helmets)](https://www.nexusmods.com/baldursgate3/mods/8229) `Hide Ears for Hoods`
 - [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `NPC Vanilla Visual Restoration`
@@ -46,8 +46,8 @@
 
 ### Added to optional mods: 💯
 
-- [Dynamic Sidebar](https://www.nexusmods.com/baldursgate3/mods/2668) `UW`
-- [Better Topbar](https://www.nexusmods.com/baldursgate3/mods/2790) `UW`\
+- [Dynamic Sidebar](https://www.nexusmods.com/baldursgate3/mods/2668) `Dynamic Sidebar UW`
+- [Better Topbar](https://www.nexusmods.com/baldursgate3/mods/2790) `Better Topbar UW`\
   Also added 16:10 to main list but overwritten by 16:9, incase people want them accessible.
 
 ***

@@ -1,8 +1,8 @@
-# Patch #5/Hotfix #17 - 🔥[Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Revision 72.
+# Patch #5/Hotfix #17 - 🔥[Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Revision 72.
 
 ***
 
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog):
+### Moved to [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog):
 
 - [Krayn Head](https://www.nexusmods.com/baldursgate3/mods/3432) replaced by [Tasha's Cauldron of Faces](https://www.nexusmods.com/baldursgate3/mods/6635)
 - [Circle of the Shepherd - Druid Subclass](https://www.nexusmods.com/baldursgate3/mods/4793) Multiple issues with this mod.\

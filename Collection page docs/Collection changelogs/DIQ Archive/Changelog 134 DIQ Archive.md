@@ -1,4 +1,4 @@
-# Patch #7/Hotfix #28 - 🔥[Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Revision 134.
+# Patch #7/Hotfix #28 - 🔥[Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Revision 134.
 
 ***
 
@@ -6,7 +6,7 @@
 
 ***
 
-### Moved from [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv): 🗑
+### Moved from [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv): 🗑
 
 - [Bloodless Begone](https://www.nexusmods.com/baldursgate3/mods/4520) `Love Bite NoFX`. Redundant, included my own edits in DIQ Misc Patches.
 - [Combat Extender](https://www.nexusmods.com/baldursgate3/mods/5207) `Combat Extender AI (CX AI)`. Sick of the issues associated with AI edits. Thanks to a change I made enemies should still be inclined to kill downed players.
@@ -32,13 +32,13 @@
 
 ***
 
-### Mods pending updates for return to [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv):
+### Mods pending updates for return to [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv):
 
 - [Epilogue Kisses For Wyll](https://www.nexusmods.com/baldursgate3/mods/9550)
 - [Astarion Kiss Dialogue Fixed](https://www.nexusmods.com/baldursgate3/mods/8471)
 - [Improved World Tooltips](https://www.nexusmods.com/baldursgate3/mods/5342) `IWT - BH2 - Preview`.
 - [Universal Max Stack](https://www.nexusmods.com/baldursgate3/mods/4359)
 
-### Mods pending updates for return to [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z):
+### Mods pending updates for return to [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z):
 
 - [The Pugilist](https://www.nexusmods.com/baldursgate3/mods/7753)

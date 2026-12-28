@@ -1,8 +1,8 @@
-# Patch #5/Hotfix #17 - 🔥[Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Revision 64.
+# Patch #5/Hotfix #17 - 🔥[Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Revision 64.
 
 ***
 
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog):
+### Moved to [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog):
 
 - [Vanguard Class](https://www.nexusmods.com/baldursgate3/mods/3686) + `Charisma Variant`.
 - [Critical Miss Has Consequences](https://www.nexusmods.com/baldursgate3/mods/1883)

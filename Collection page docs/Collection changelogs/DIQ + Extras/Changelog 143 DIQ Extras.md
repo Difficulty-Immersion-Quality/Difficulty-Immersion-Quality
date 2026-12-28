@@ -1,10 +1,10 @@
-# Patch #8/Hotfix #35 - 🔥[Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Revision 143.
+# Patch #8/Hotfix #35 - 🔥[Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Revision 143.
 
 ### ✅Don't forget to endorse and upvote the collection if you enjoy it! 😘 You can support continued development via my [Ko-fi](https://ko-fi.com/baldursgoonsack)!💖
 
 ***
 
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog): 🗑
+### Moved to [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog): 🗑
 
 - [Basket Underwear to Underwear Slot](https://www.nexusmods.com/baldursgate3/mods/1186) \
   Deprecated, my [DIQ Patches - Treasure Tables and More](https://www.nexusmods.com/baldursgate3/mods/9095) inherently do this now.
@@ -12,13 +12,13 @@
   Not as cool as [Fire and Smoke Dice](https://www.nexusmods.com/baldursgate3/mods/17402) IMO.
 - [Scantily Mizora - Outfit Replacer (NPC VO Compatible)](https://www.nexusmods.com/baldursgate3/mods/13782) `Scantily Mizora E`; `Scantily Mizora Wings Addon - NPC VO`
 - [Scantily Alfira - Outfit Replacer](https://www.nexusmods.com/baldursgate3/mods/14322) `Scantily Alfira B`\
-  Not really fitting with the scope of [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) or the theme of DIQ, even as optionals I just wanted to remove them.
+  Not really fitting with the scope of [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) or the theme of DIQ, even as optionals I just wanted to remove them.
 - [Nia' Heads - DELETED](https://www.nexusmods.com/baldursgate3/mods/17445) \
   Deprecated, replaced by [Nia' Heads Pack 1](https://www.nexusmods.com/baldursgate3/mods/20570).
 - [Nia' Heads 2 - DELETED](https://www.nexusmods.com/baldursgate3/mods/17944) \
   Deprecated, replaced by [Nia' Heads Pack 2](https://www.nexusmods.com/baldursgate3/mods/20599).
 
-### Moved from [DIQ](https://next.nexusmods.com/baldursgate3/collections/pns4qv) to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
+### Moved from [DIQ](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) to [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg): 👔
 
 - [HUNTRIX Head presets](https://www.nexusmods.com/baldursgate3/mods/18199) `Huntrix - UTAV`
 - [Starbound - LADS Reimagined Head Presets](https://www.nexusmods.com/baldursgate3/mods/19289) `Starbound - LADS Reimagined - UTAV`

@@ -1,4 +1,4 @@
-# Patch #8/Hotfix #35 - 🔥[Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Revision 141.
+# Patch #8/Hotfix #35 - 🔥[Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Revision 141.
 
 ### ✅Don't forget to endorse and upvote the collection if you enjoy it! 😘 You can support continued development via my [Ko-fi](https://ko-fi.com/baldursgoonsack)!💖
 
@@ -8,14 +8,14 @@
 
 ***
 
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog): 🗑
+### Moved to [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog): 🗑
 
 - [rhaenyra targaryen hairstyles](https://www.nexusmods.com/baldursgate3/mods/17406) `the realms delight hairstyle`; `the syrax rider hairstyle`
 - [Mouch's Hairs Vol. I](https://www.nexusmods.com/baldursgate3/mods/17142)
 - [Ren's Divine Hair Pack 3](https://www.nexusmods.com/baldursgate3/mods/10969) `Marika The eternal Hair From Ryan reoss`
 - [Em's Dreads and Braids Hair](https://www.nexusmods.com/baldursgate3/mods/8477)
 
-### Moved from [DIQ](https://next.nexusmods.com/baldursgate3/collections/pns4qv) to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
+### Moved from [DIQ](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) to [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg): 👔
 
 - [Short Flowery Hair](https://www.nexusmods.com/baldursgate3/mods/5926)
 - [Long Flowery Hair](https://www.nexusmods.com/baldursgate3/mods/5705)

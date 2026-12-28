@@ -13,7 +13,7 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [Visible Shields](https://www.nexusmods.com/baldursgate3/mods/492)
 - [That Unsightly Mole - A Very Subtle Astarion Edit](https://www.nexusmods.com/baldursgate3/mods/1613)
@@ -27,7 +27,7 @@
 
 # Moved 📨
 
-### Moved to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
+### Moved to [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg): 👔
 - [Blossom's Unique Presets](https://www.nexusmods.com/baldursgate3/mods/8560)
 - [Blossom's Presets](https://www.nexusmods.com/baldursgate3/mods/8317) \
   Old versions.

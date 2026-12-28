@@ -7,7 +7,7 @@
 - Read!📜Follow [updating instructions](https://codeberg.org/BaldursGoonsack/Difficulty-Immersion-Quality/wiki/04-Updating)!
 - [BG3MM](https://github.com/LaughingLeader/BG3ModManager) version [1.0.12.9](https://github.com/LaughingLeader/BG3ModManager/releases/tag/1.0.12.9).
 - Get updated configs and load order [here](https://www.nexusmods.com/baldursgate3/mods/9784) or in the [Discord](https://discord.com/invite/baldursgoonsacks).
-- Save safe!✅Just view the updating instructions on the [About](https://next.nexusmods.com/baldursgate3/collections/pns4qv?tab=about) page, and follow best practices.
+- Save safe!✅Just view the updating instructions on the [About](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv?tab=about) page, and follow best practices.
 
 ***
 
@@ -20,7 +20,7 @@
 - Cosmetic items showing in vendors and with stats? Utility spells not in the container? Other overwrites not present?\
   -\>Just update **every mod that I have authored** in [Vortex](https://www.nexusmods.com/about/vortex/) so they definitely have the correct packing priority, fresh install of my multitool borked me.
 - Shadow Blade has concentration and only lasts for 10 turns when it shouldn't.\
-  -\> Update [Goon's Spell Overhaul](https://www.nexusmods.com/baldursgate3/mods/15481) `Level 2` in [Vortex](https://www.nexusmods.com/about/vortex/).
+  -\> Update [Goon's Spell Overhaul](https://www.nexusmods.com/baldursgate3/mods/15481) `Goon's Spell Overhaul - Level 2` in [Vortex](https://www.nexusmods.com/about/vortex/).
 - [Companion And NPC Face Texture Tweaks](https://www.nexusmods.com/baldursgate3/mods/36) broke for some reason, probably related to my new OS and transferring of files; I'll look at having a properly clean [Vortex](https://www.nexusmods.com/about/vortex/) environment for Revision 140; I tried troubleshooting it but it's simply not included for 139. If you want to add it (loose files version), delete the Human folder from `Generated\Public\Shared\Assets\Characters\_Models` in its staging folder, and set it to load BEFORE all the conflicts in the [Vortex](https://www.nexusmods.com/about/vortex/) rules.
 
 ***
@@ -44,7 +44,7 @@
 ### Visuals:📸
 
 - [Dragonborn Walk to Idle Animation Bug Fix - Male and Female](https://www.nexusmods.com/baldursgate3/mods/19663) `Dragonborn Walk Fix Female`; `Dragonborn Walk Fix Male`
-- [Half-Orcs Stand Tall](https://www.nexusmods.com/baldursgate3/mods/19679) `(Female)`; `(Male)`
+- [Half-Orcs Stand Tall](https://www.nexusmods.com/baldursgate3/mods/19679) `Half-Orcs Stand Tall (Female)`; `Half-Orcs Stand Tall (Male)`
 
 ***
 
@@ -56,7 +56,7 @@
 
 - [5e Spells](https://www.nexusmods.com/baldursgate3/mods/125)
 - [Arcane Recovery - Spell Balance Intent and Flavor](https://www.nexusmods.com/baldursgate3/mods/19623)
-- [Goon's Spell Overhaul](https://www.nexusmods.com/baldursgate3/mods/15481) `Level 2`
+- [Goon's Spell Overhaul](https://www.nexusmods.com/baldursgate3/mods/15481) `Goon's Spell Overhaul - Level 2`
 
 ### Feats:💪
 
@@ -89,7 +89,7 @@
 ### Visuals:📸
 
 - [HUNTRIX Head presets](https://www.nexusmods.com/baldursgate3/mods/18199) `Huntrix - UTAV`
-- [November Heads](https://www.nexusmods.com/baldursgate3/mods/19640) `UTAV`
+- [November Heads](https://www.nexusmods.com/baldursgate3/mods/19640) `November Heads - UTAV`
 
 ### Other:🔍
 

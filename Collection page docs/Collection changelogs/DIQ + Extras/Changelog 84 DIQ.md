@@ -12,7 +12,7 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - **21** custom head preset files have been removed, due to not having UTAV compatible versions.
 - [Send Wares To Trader](https://www.nexusmods.com/baldursgate3/mods/6540) \
@@ -60,7 +60,7 @@
 - [Valuable Gemstones](https://www.nexusmods.com/baldursgate3/mods/5963)
 - [Elven Weaponry - Academy Robes](https://www.nexusmods.com/baldursgate3/mods/8137)
 - [Lathander's Armory - Shields Armour Books - Cleric Paladin](https://www.nexusmods.com/baldursgate3/mods/4711)
-- [Unique Tav Custom Appearance](https://www.nexusmods.com/baldursgate3/mods/2754) `Data`; `Pak`; `ASTRLGE Patch`
+- [Unique Tav Custom Appearance](https://www.nexusmods.com/baldursgate3/mods/2754) `Unique Tav Data`; `Pak`; `ASTRLGE Patch`
 - [Seamless and Smooth Fem Gith Body Textures](https://www.nexusmods.com/baldursgate3/mods/2844) `Addon for other genitalia`; `Unique Tav`
 - [Handsome Half-Orc Body Textures](https://www.nexusmods.com/baldursgate3/mods/6191) `Player and NPC`; `Unique Tav`
 - [Tyr - T2 Head](https://www.nexusmods.com/baldursgate3/mods/7062)

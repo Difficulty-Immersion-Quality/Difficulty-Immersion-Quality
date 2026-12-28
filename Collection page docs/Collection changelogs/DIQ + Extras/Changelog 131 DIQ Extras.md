@@ -1,10 +1,10 @@
-# Patch #7/Hotfix #28 - 🔥[Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Revision 131.
+# Patch #7/Hotfix #28 - 🔥[Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Revision 131.
 
 ### ✅Don't forget to endorse and upvote the collection if you enjoy it! 😘 You can support continued development via my [Ko-fi](https://ko-fi.com/baldursgoonsack)!💖
 
 ***
 
-### Moved from [DIQ](https://next.nexusmods.com/baldursgate3/collections/pns4qv) to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
+### Moved from [DIQ](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) to [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg): 👔
 
 - [Bloodmoon Armour Set](https://www.nexusmods.com/baldursgate3/mods/11493) \
   Accidentally placed in the main list last revision.
@@ -15,7 +15,7 @@
   Athena's Chiton\
   BloomCore Outfit\
   Persepone's Gift
-- [Kascayde's Lingerie - Corsets and Fishnets Galore](https://www.nexusmods.com/baldursgate3/mods/14627) `CAMP Versions Addon`
+- [Kascayde's Lingerie - Corsets and Fishnets Galore](https://www.nexusmods.com/baldursgate3/mods/14627) `Kascayde's Lingerie- CAMP Versions Addon`
 - [FANG's Dress](https://www.nexusmods.com/baldursgate3/mods/14858)
 - [Lunar Sorceress](https://www.nexusmods.com/baldursgate3/mods/14678)
 - [Dead or alive - Kasumi and Ayane's wardrobe](https://www.nexusmods.com/baldursgate3/mods/13185)
@@ -41,6 +41,6 @@
 - [Scantily Camp Outfit](https://www.nexusmods.com/baldursgate3/mods/2617) `SCO Addon`
 - [Kascayde's Lingerie - Corsets and Fishnets Galore](https://www.nexusmods.com/baldursgate3/mods/14627)
 - [Kascayde's Wardrobe of Hedonistic Debauchery](https://www.nexusmods.com/baldursgate3/mods/13983)
-- [Final Fantasy XIV Gear](https://www.nexusmods.com/baldursgate3/mods/10633) `Pack 4`
+- [Final Fantasy XIV Gear](https://www.nexusmods.com/baldursgate3/mods/10633) `Final Fantasy XIV Gear Pack 4`
 - [Mantis' Tiefling Duo Presets (BT1 tiefling heads)](https://www.nexusmods.com/baldursgate3/mods/14055)
 - [Lydia's Heads - Serafina](https://www.nexusmods.com/baldursgate3/mods/11364)

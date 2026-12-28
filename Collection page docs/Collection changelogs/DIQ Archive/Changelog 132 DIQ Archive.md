@@ -1,4 +1,4 @@
-# Patch #7/Hotfix #28 - 🔥[Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Revision 132.
+# Patch #7/Hotfix #28 - 🔥[Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Revision 132.
 
 ***
 
@@ -6,7 +6,7 @@
 
 ***
 
-### Moved from [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv): 🗑
+### Moved from [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv): 🗑
 
 - [Everybody Dyes Unlimited Dyeing](https://www.nexusmods.com/baldursgate3/mods/936) Redundant.
 - [Permanent Weapon Bond](https://www.nexusmods.com/baldursgate3/mods/2673) Will be getting replaced by me next revision most likely, I have a mostly functional WIP that'll be the best QoL mod out for weapon enchants (probably).
@@ -25,13 +25,13 @@
 - [JWL Histories and Occupations for Patch 7](https://www.nexusmods.com/baldursgate3/mods/14867) `No ASI Patch`. Integrated in my own patches.
 - Item and Spell Bug Fixes - Mod.io Broken links after 1 week, not really needed anyway.
 
-### Moved from [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z): 🗑
+### Moved from [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z): 🗑
 
 - [Dark Ranger](https://www.nexusmods.com/baldursgate3/mods/8082) Replaced by [Umbral Archer - Ranger subclass](https://www.nexusmods.com/baldursgate3/mods/14971).
 
 ***
 
-### Mods pending updates for return to [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv):
+### Mods pending updates for return to [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv):
 
 - [Epilogue Kisses For Wyll](https://www.nexusmods.com/baldursgate3/mods/9550)
 - [Astarion Kiss Dialogue Fixed](https://www.nexusmods.com/baldursgate3/mods/8471)
@@ -40,6 +40,6 @@
   I guess I wouldn't mind seeing this updated too, even if it's not as needed on Patch #7.
 - [Universal Max Stack](https://www.nexusmods.com/baldursgate3/mods/4359)
 
-### Mods pending updates for return to [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z):
+### Mods pending updates for return to [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z):
 
 - [The Pugilist](https://www.nexusmods.com/baldursgate3/mods/7753)

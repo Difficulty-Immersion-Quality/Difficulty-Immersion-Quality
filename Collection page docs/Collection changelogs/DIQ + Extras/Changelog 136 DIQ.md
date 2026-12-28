@@ -11,7 +11,7 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [ImpUI (ImprovedUI)](https://www.nexusmods.com/baldursgate3/mods/366) \
   Replaced by [ImpUI\_P8\_Fork (ImprovedUI)](https://www.nexusmods.com/baldursgate3/mods/16649).
@@ -104,7 +104,7 @@
 - [Compatibility Framework Subclass Patches](https://www.nexusmods.com/baldursgate3/mods/6996)
 - [Luma's Mod Index](https://www.nexusmods.com/baldursgate3/mods/6314) `DIQ Wizard Patch 1.1.0`
 
-### Moved from [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z): 🗑
+### Moved from [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z): 🗑
 
 - [Bloodletter - a rogue sublcass](https://www.nexusmods.com/baldursgate3/mods/5018)
 - [The Investigator](https://www.nexusmods.com/baldursgate3/mods/12687)
@@ -130,7 +130,7 @@
 
 # Moved 📨
 
-### Moved to [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z) from [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv):🧙🏻‍♂️
+### Moved to [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z) from [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv):🧙🏻‍♂️
 
 - [PF2e Spells Updated and Reduced](https://www.nexusmods.com/baldursgate3/mods/15367)
 - [PF2e Spells Compatibility Patch](https://www.nexusmods.com/baldursgate3/mods/5584)
@@ -142,10 +142,10 @@
 ### Moved to optional mods: 💯
 
 - [A Gith Can Change Their Spots](https://www.nexusmods.com/baldursgate3/mods/13134)
-- [Dynamic Sidebar](https://www.nexusmods.com/baldursgate3/mods/2668) `16 to 10`
-- [Better Topbar](https://www.nexusmods.com/baldursgate3/mods/2790) `16 to 10`
+- [Dynamic Sidebar](https://www.nexusmods.com/baldursgate3/mods/2668) `Dynamic Sidebar 16 to 10`
+- [Better Topbar](https://www.nexusmods.com/baldursgate3/mods/2790) `Better Topbar 16 to 10`
 
-### Moved to [DIQ Armoury](https://next.nexusmods.com/baldursgate3/collections/y7cdjf): ⚔️
+### Moved to [DIQ Armoury](https://www.nexusmods.com/games/baldursgate3/collections/y7cdjf): ⚔️
 
 - [Steel Watch Armaments](https://www.nexusmods.com/baldursgate3/mods/13364)
 
@@ -218,10 +218,10 @@
 
 ### Added to optional mods: 💯
 
-- [Better Character and Party Panels](https://www.nexusmods.com/baldursgate3/mods/1580) `16x10 4 chars 5x9 inventory`; `UW 6 chars 6x9 inventory`
+- [Better Character and Party Panels](https://www.nexusmods.com/baldursgate3/mods/1580) `BCPP 16x10 4 chars 5x9 inventory`; `BCPP UW 6 chars 6x9 inventory`
 - [Shadows of the Gate](https://www.nexusmods.com/baldursgate3/mods/17611) `Shadowcasting`; `Shadowed Torches`; `Vegetation Shadows`\
   **Note:** `Vegetation Shadows` may cause flickering issues.
-- [Jules' Tattoos 1](https://www.nexusmods.com/baldursgate3/mods/17555) `KAVT - Additional Tattoo Slots`
+- [Jules' Tattoos 1](https://www.nexusmods.com/baldursgate3/mods/17555) `Jules' Tattoos - KAVT - Additional Tattoo Slots`
 - [Myky's Makeup and Tattoos](https://www.nexusmods.com/baldursgate3/mods/11280) `KAVT`
 
 ***
@@ -232,7 +232,7 @@
 
 ### Class, spell and feat mods:✨
 
-- [Goon's Spell Overhaul](https://www.nexusmods.com/baldursgate3/mods/15481) `Misc`
+- [Goon's Spell Overhaul](https://www.nexusmods.com/baldursgate3/mods/15481) `Goon's Spell Overhaul - Misc`
 - [5e Spells](https://www.nexusmods.com/baldursgate3/mods/125)
 - [5e Spells Compatibility Patch](https://www.nexusmods.com/baldursgate3/mods/7054)
 - [Homebrew Spells](https://www.nexusmods.com/baldursgate3/mods/473)
@@ -332,5 +332,5 @@
 ### Updated optional mods: 🔧
 
 - [OIO - Overexplained Interaction Options - DCs Approvals and Flags in Dialogues](https://www.nexusmods.com/baldursgate3/mods/2631) `OIO Prime`
-- [Dynamic Sidebar](https://www.nexusmods.com/baldursgate3/mods/2668) `UW`
-- [Better Topbar](https://www.nexusmods.com/baldursgate3/mods/2790) `UW`
+- [Dynamic Sidebar](https://www.nexusmods.com/baldursgate3/mods/2668) `Dynamic Sidebar UW`
+- [Better Topbar](https://www.nexusmods.com/baldursgate3/mods/2790) `Better Topbar UW`

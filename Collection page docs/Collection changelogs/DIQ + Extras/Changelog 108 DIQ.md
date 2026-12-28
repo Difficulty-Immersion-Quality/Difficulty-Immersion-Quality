@@ -75,7 +75,7 @@
 - [P4 Bangs Bangs Everywhere (a Fringes and Extra Hair mod)](https://www.nexusmods.com/baldursgate3/mods/4681)
 - [Astralities' Hair Color Supplement](https://www.nexusmods.com/baldursgate3/mods/2002)
 - [Astralities' Hair Color Overhaul](https://www.nexusmods.com/baldursgate3/mods/5020)
-- [Astralities' Hair Color Collection](https://www.nexusmods.com/baldursgate3/mods/7852) + `Compatibility Patch`
+- [Astralities' Hair Color Collection](https://www.nexusmods.com/baldursgate3/mods/7852) + `Astralities' Hair Color Compatibility Patch`
 - [Astralities' Fantasy Skintone Expansion](https://www.nexusmods.com/baldursgate3/mods/2900)
 - [Astralities' Sublime Skintones](https://www.nexusmods.com/baldursgate3/mods/8534)
 - [Draconic Scales - Color Expansion](https://www.nexusmods.com/baldursgate3/mods/10686)

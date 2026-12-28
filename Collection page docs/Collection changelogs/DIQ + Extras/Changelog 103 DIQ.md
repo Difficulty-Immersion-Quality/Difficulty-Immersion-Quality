@@ -8,7 +8,7 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [Expansion (with Bladesinger) Level 13-20 (Configurable)](https://www.nexusmods.com/baldursgate3/mods/279) `Expansion XP`\
   Redundant.
@@ -24,7 +24,7 @@
 
 # Moved 📨
 
-### Moved to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
+### Moved to [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg): 👔
 
 - [Yogurt Heads - Half Orc and Elf Presets](https://www.nexusmods.com/baldursgate3/mods/4213)
 - [Some Heads For Bodytype 2](https://www.nexusmods.com/baldursgate3/mods/928) + `heads_bodytype4`
@@ -42,7 +42,7 @@
 - [Shield Bash as Action](https://www.nexusmods.com/baldursgate3/mods/6279)
 - [Vivid Landscapes - Fire and Ashes](https://www.nexusmods.com/baldursgate3/mods/11520) `1k`
 - [Tag Framework](https://www.nexusmods.com/baldursgate3/mods/6545)
-- [Myky's Heads](https://www.nexusmods.com/baldursgate3/mods/11274) + `Unique Tav Patch`
+- [Myky's Heads](https://www.nexusmods.com/baldursgate3/mods/11274) + `Myky's Heads - Unique Tav Patch`
 - [NPC Visual Overhaul (WIP) - NPC VO](https://www.nexusmods.com/baldursgate3/mods/11373) `Aylin`; `Cazador`
 - [Infinite Turn Fix](https://www.nexusmods.com/baldursgate3/mods/11440)
 - [Wyll's Act 3 Romance Tweaks](https://www.nexusmods.com/baldursgate3/mods/11442)
@@ -60,7 +60,7 @@
 - [Myky's Makeup and Tattoos](https://www.nexusmods.com/baldursgate3/mods/11280) \
   `Myky's Makeup and Tattoos - Unique Tav`\
   `Myky's Makeup (Stubble) - Unique Tav`.
-- [Vivid Landscapes - Fire and Ashes](https://www.nexusmods.com/baldursgate3/mods/11520) `4k`
+- [Vivid Landscapes - Fire and Ashes](https://www.nexusmods.com/baldursgate3/mods/11520) `Vivid Landscapes - Fire and Ashes 4k`
 
 ***
 

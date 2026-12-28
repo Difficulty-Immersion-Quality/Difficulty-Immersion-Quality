@@ -40,7 +40,7 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 ### Spells:✨
 
@@ -91,7 +91,7 @@
 ### UI:💻
 
 - [Waiting With Style - AIMRYAX Loading Screen Overhaul](https://www.nexusmods.com/baldursgate3/mods/10713) `Waiting With Style - Base Edition`\
-  Swapped to [Immersive Loading Screens](https://www.nexusmods.com/baldursgate3/mods/1758) `With Vignette`.
+  Swapped to [Immersive Loading Screens](https://www.nexusmods.com/baldursgate3/mods/1758) `Immersive Loading Screens - With Vignette`.
 
 ### Visuals:📸
 
@@ -115,7 +115,7 @@
 
 # Moved 📨
 
-### Moved to [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) from [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog): 🗑
+### Moved to [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) from [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog): 🗑
 
 - [Buff Exploit Fix - MCM](https://www.nexusmods.com/baldursgate3/mods/13652) \
   Bengt has fixed it up, and we are once again saved from ourselves.
@@ -172,7 +172,7 @@
 
 ### UI:💻
 
-- [Immersive Loading Screens](https://www.nexusmods.com/baldursgate3/mods/1758) `With Vignette`
+- [Immersive Loading Screens](https://www.nexusmods.com/baldursgate3/mods/1758) `Immersive Loading Screens - With Vignette`
 
 ### Visuals:📸
 
@@ -184,7 +184,7 @@
 - [Metallic Body Tattoo Colours in CC](https://www.nexusmods.com/baldursgate3/mods/19296)
 - [Tepkunset Hair Collection](https://www.nexusmods.com/baldursgate3/mods/7156)
 - [Starbound - LADS Reimagined Head Presets](https://www.nexusmods.com/baldursgate3/mods/19289) `Starbound - LADS Reimagined - UTAV`
-- [November Heads](https://www.nexusmods.com/baldursgate3/mods/19640) `UTAV`
+- [November Heads](https://www.nexusmods.com/baldursgate3/mods/19640) `November Heads - UTAV`
 - [Anders Crew Redone - True Paladins of Tyr](https://www.nexusmods.com/baldursgate3/mods/16696) `Anders Crew Redone - Infernal Robes Edition`
 - [Commander Voss Redone - Mha stil'na forjun inyeri](https://www.nexusmods.com/baldursgate3/mods/19176)
 - [Prince Orpheus Redone - A New Hope](https://www.nexusmods.com/baldursgate3/mods/19322)
@@ -196,7 +196,7 @@
 - [Better Shroom Glow - Upscaled Myconid Glow Textures](https://www.nexusmods.com/baldursgate3/mods/19436)
 - [ABSolutely Companions](https://www.nexusmods.com/baldursgate3/mods/19073) `ABSolutely Laezel`
 - [Shadowheart Shapeshift Haircolor Fix](https://www.nexusmods.com/baldursgate3/mods/19536)
-- [Goon's Doll House - NPC Vanilla Visual Overwrites](https://www.nexusmods.com/baldursgate3/mods/19545) `Bex`; `Cal`; `Danis`; `Hope`; `Kagha`; `Lia`; `Rolan`
+- [Goon's Doll House - NPC Vanilla Visual Overwrites](https://www.nexusmods.com/baldursgate3/mods/19545) `Goon's Doll House - Vanilla - Bex`; `Goon's Doll House - Vanilla - Cal`; `Goon's Doll House - Vanilla - Danis`; `Hope`; `Kagha`; `Goon's Doll House - Vanilla - Lia`; `Goon's Doll House - Vanilla - Rolan`
 
 ### Other:🔍
 
@@ -241,7 +241,7 @@
 - [Spells Extra - DND 5E Library](https://www.nexusmods.com/baldursgate3/mods/11291)
 - [Unholy Smite for Oathbreakers](https://www.nexusmods.com/baldursgate3/mods/15366)
 - [Goon's Coffee Lock - Use Warlock Spell Slots First](https://www.nexusmods.com/baldursgate3/mods/17634) `Goon's Coffee Lock - Decaf`
-- [Goon's Spell Overhaul](https://www.nexusmods.com/baldursgate3/mods/15481) `Cantrips`; `Level 1`
+- [Goon's Spell Overhaul](https://www.nexusmods.com/baldursgate3/mods/15481) `Goon's Spell Overhaul - Cantrips`; `Goon's Spell Overhaul - Level 1`
 
 ### Feats:💪
 
@@ -289,7 +289,7 @@
 - [Valkrana's Undead Encounters - New Bosses Fights Items and Allies - Including Act 3](https://www.nexusmods.com/baldursgate3/mods/9024)
 - [Illithid Powers Overhaul 2](https://www.nexusmods.com/baldursgate3/mods/5105)
 - [Illithid Powers Consolidated (compatible with IPO2)](https://www.nexusmods.com/baldursgate3/mods/16671)
-- [Heavy Weapons RAW](https://www.nexusmods.com/baldursgate3/mods/19028) `5R 2024`
+- [Heavy Weapons RAW](https://www.nexusmods.com/baldursgate3/mods/19028) `Heavy Weapons RAW - 5R 2024`
 - [Goon's Throwing Overhaul](https://www.nexusmods.com/baldursgate3/mods/15126) `Goon's Gear and Throwing Overhaul`
 - [Rage and Resilience - Barbarian Equipment](https://www.nexusmods.com/baldursgate3/mods/14744)
 - [Song and Steel - Bard Equipment](https://www.nexusmods.com/baldursgate3/mods/14078)
@@ -327,7 +327,7 @@
 - [ABSolutely](https://www.nexusmods.com/baldursgate3/mods/18726)
 - [Myky's Hairstyles](https://www.nexusmods.com/baldursgate3/mods/16198)
 - [hijimare hairs](https://www.nexusmods.com/baldursgate3/mods/13881)
-- [Myky's Heads](https://www.nexusmods.com/baldursgate3/mods/11274) + `Unique Tav Patch`
+- [Myky's Heads](https://www.nexusmods.com/baldursgate3/mods/11274) + `Myky's Heads - Unique Tav Patch`
 - [Githyanki Heads by BG3.Portraits](https://www.nexusmods.com/baldursgate3/mods/15132) `Githyanki Heads Unique Tav`
 - [Gortash's New Look](https://www.nexusmods.com/baldursgate3/mods/18761)
 - [NPC Redesign - Cazador Szarr by AzazeL and Moon Blossom](https://www.nexusmods.com/baldursgate3/mods/17073)

@@ -74,7 +74,7 @@
 ### Other mods:🔍
 
 - [Scantily Camp Outfit](https://www.nexusmods.com/baldursgate3/mods/2617)
-- [Gale's Wizardly Updo](https://www.nexusmods.com/baldursgate3/mods/3546) `Default (PAK)`
+- [Gale's Wizardly Updo](https://www.nexusmods.com/baldursgate3/mods/3546) `Gale's Wizardly Updo - Default (PAK)`
 - [Mizora and Neres Hairstyle (plus Accessoires)](https://www.nexusmods.com/baldursgate3/mods/4057)
 - [ImprovedUI ReleaseReady](https://www.nexusmods.com/baldursgate3/mods/366) `Assets`
 - [Better Inventory UI (with Mark Books as Read support)](https://www.nexusmods.com/baldursgate3/mods/4597) \

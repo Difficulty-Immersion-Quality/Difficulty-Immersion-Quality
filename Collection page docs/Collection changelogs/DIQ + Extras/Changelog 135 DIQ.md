@@ -21,7 +21,7 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [Valdacil's Spell Adjustments (Vanilla and 5E Spells)](https://www.nexusmods.com/baldursgate3/mods/4426) `Vanilla`; `VSA (Patch) - Clerics Subclasses`; `VSA (Vanilla) - Remove VFX`
 - [Rebalance - Level 1 Spells](https://www.nexusmods.com/baldursgate3/mods/5221)
@@ -91,7 +91,7 @@
 - [Dialogue Voice Quality Restoration (DVQR)](https://www.nexusmods.com/baldursgate3/mods/8224) `1. DVQR - Main`\
   (I DON'T KNOW WHERE THIS FILE WENT)
 
-### Moved from [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z): 🗑
+### Moved from [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z): 🗑
 
 - [Unholy Smite - Empowering Oathbreakers (And Other Paladin Subclasses)](https://www.nexusmods.com/baldursgate3/mods/7609) `Unholy Smite - For Blackguard`\
   We're using [Improved Unholy Smite for Oathbreakers](https://www.nexusmods.com/baldursgate3/mods/12916) now, and Blackguard has enough of its own smites anyway.
@@ -105,7 +105,7 @@
 
 # Moved 📨
 
-### Moved to [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z): 🧙🏻‍♂️
+### Moved to [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z): 🧙🏻‍♂️
 
 - [Extra Attack for Rogue CF](https://www.nexusmods.com/baldursgate3/mods/13487)
 
@@ -115,11 +115,11 @@
 
 ### Other additions:
 
-- [Ultimate NPC Stat Overhaul](https://www.nexusmods.com/baldursgate3/mods/15535) `Extras`
+- [Ultimate NPC Stat Overhaul](https://www.nexusmods.com/baldursgate3/mods/15535) `Ultimate NPC Stat Overhaul - Extras`
 - [Goon's Condition and Surface Overhaul](https://www.nexusmods.com/baldursgate3/mods/17320)
-- [Rebalance - Nerfs](https://www.nexusmods.com/baldursgate3/mods/5712) `Nerfs (Resonance Stone)`
+- [Rebalance - Nerfs](https://www.nexusmods.com/baldursgate3/mods/5712) `Rebalance - Nerfs (Resonance Stone)`
 - [Difficulty Immersion Quality Collection - Misc Files](https://www.nexusmods.com/baldursgate3/mods/9784) `Returning Weapon QoL - Goon Patch`
-- [Goon's Short Legs Overhaul - Full Movement for Short Races](https://www.nexusmods.com/baldursgate3/mods/17616) `UNSO`
+- [Goon's Short Legs Overhaul - Full Movement for Short Races](https://www.nexusmods.com/baldursgate3/mods/17616) `Goon's Short Legs Overhaul - UNSO`
 - [Goon's Barbarian Overhaul](https://www.nexusmods.com/baldursgate3/mods/17654)
 - [Goon's Bard Overhaul](https://www.nexusmods.com/baldursgate3/mods/17658)
 - [Goon's Cleric Overhaul](https://www.nexusmods.com/baldursgate3/mods/17471)
@@ -129,7 +129,7 @@
 - [Goon's Sorcerer Overhaul](https://www.nexusmods.com/baldursgate3/mods/17657)
 - [Goon's Wizard Overhaul](https://www.nexusmods.com/baldursgate3/mods/17659)
 - [Goon's Slayer Overhaul](https://www.nexusmods.com/baldursgate3/mods/17963)
-- [Goon's Coffee Lock - Use Warlock Spell Slots First](https://www.nexusmods.com/baldursgate3/mods/17634) `Decaf`
+- [Goon's Coffee Lock - Use Warlock Spell Slots First](https://www.nexusmods.com/baldursgate3/mods/17634) `Goon's Coffee Lock - Decaf`
 - [Command Undead - Necromancy Subclass Feature](https://www.nexusmods.com/baldursgate3/mods/6291) `Command Undead Level 14`
 - [Grimoire Familiar](https://www.nexusmods.com/baldursgate3/mods/17704)
 - [Pernicious Thread - Necromancy Spell](https://www.nexusmods.com/baldursgate3/mods/8733)
@@ -157,7 +157,7 @@
 - [Varscona](https://www.nexusmods.com/baldursgate3/mods/2785)
 - [Secret Scrolls](https://www.nexusmods.com/baldursgate3/mods/416) `Extended`
 - [Secret Scrolls for 5e Spells](https://www.nexusmods.com/baldursgate3/mods/2145) `Extended`
-- [Elixirs Revised](https://www.nexusmods.com/baldursgate3/mods/10073) `C`
+- [Elixirs Revised](https://www.nexusmods.com/baldursgate3/mods/10073) `Elixirs Revised C`
 - [Astarion's Hairbrush Replacer](https://www.nexusmods.com/baldursgate3/mods/6994) \
   Dialogue/Story:
 - [Astarion Docks Narration Unlocked](https://www.nexusmods.com/baldursgate3/mods/14048)
@@ -245,7 +245,7 @@
 - [Features from DnD 5E Planescape](https://www.nexusmods.com/baldursgate3/mods/12096)
 - [Features from DnD 5E Spelljammer](https://www.nexusmods.com/baldursgate3/mods/13195)
 - [Goon's Spell Overhaul](https://www.nexusmods.com/baldursgate3/mods/15481) \
-  Now split into modules based on level. `Misc`, `Cantrips`, `Level 1`, `Level 2`, `Level 3`, `Level 4`, `Level 5`, `Level 7`, `Level 8` & `Level 9`.
+  Now split into modules based on level: `Goon's Spell Overhaul - Misc`; `Goon's Spell Overhaul - Cantrips`; `Goon's Spell Overhaul - Level 1`; `Goon's Spell Overhaul - Level 2`; `Goon's Spell Overhaul - Level 3`; `Goon's Spell Overhaul - Level 4`; `Goon's Spell Overhaul - Level 5`; `Goon's Spell Overhaul - Level 7`; `Goon's Spell Overhaul - Level 8`; `Goon's Spell Overhaul - Level 9`.
 - [Valdacil's 5e Spells Adjustment - Up 2 Date addon](https://www.nexusmods.com/baldursgate3/mods/13853)
 - [Rebalance - Level 3 Spells](https://www.nexusmods.com/baldursgate3/mods/5325)
 - [Rebalance - Level 4 Spells](https://www.nexusmods.com/baldursgate3/mods/5389)
@@ -301,7 +301,7 @@
 - [Chaos and Control - Sorcerer Equipment](https://www.nexusmods.com/baldursgate3/mods/15116)
 - [Pact and Power - Warlock Equipment](https://www.nexusmods.com/baldursgate3/mods/14327)
 - [Wands and Weave - Wizard Equipment](https://www.nexusmods.com/baldursgate3/mods/13829)
-- [Fade's Equipment Distribution (FED)](https://www.nexusmods.com/baldursgate3/mods/13824) `FED - SE`\
+- [Fade's Equipment Distribution (FED)](https://www.nexusmods.com/baldursgate3/mods/13824) `Fade's Equipment Distribution - FED - SE`\
   Mechanics:
 - [Grit and Glory - Injuries Exhaustion and Madness - MCM](https://www.nexusmods.com/baldursgate3/mods/14863)
 - [Hardcore Healing Potions](https://www.nexusmods.com/baldursgate3/mods/15391)
@@ -309,7 +309,7 @@
 - [Sensible Ambushing - Stealth Combat Overhaul](https://www.nexusmods.com/baldursgate3/mods/13114)
 - [True Darkness - 5e RAW](https://www.nexusmods.com/baldursgate3/mods/13542)
 - [Rebalance - Common Effects](https://www.nexusmods.com/baldursgate3/mods/5755)
-- [Rebalance - Nerfs](https://www.nexusmods.com/baldursgate3/mods/5712) `Nerfs (Common Effects)`
+- [Rebalance - Nerfs](https://www.nexusmods.com/baldursgate3/mods/5712) `Rebalance - Nerfs (Common Effects)`
 - [Power Hunger - Story Buffs Enhanced](https://www.nexusmods.com/baldursgate3/mods/3989)
 - [Buff Exploit Fix - MCM](https://www.nexusmods.com/baldursgate3/mods/13652)
 - [More Spell Choices and Slots - MCM](https://www.nexusmods.com/baldursgate3/mods/13472)
@@ -324,7 +324,7 @@
 - [JWL Histories and Occupations for Patch 7](https://www.nexusmods.com/baldursgate3/mods/14867)
 - [Call Your Companions](https://www.nexusmods.com/baldursgate3/mods/14979)
 - [Auto Send Read Books To Camp](https://www.nexusmods.com/baldursgate3/mods/7035)
-- [Carry Weight Increased - Up To Over 9000](https://www.nexusmods.com/baldursgate3/mods/522) `Pickup and Send Heavy Objects - V3`\
+- [Carry Weight Increased - Up To Over 9000](https://www.nexusmods.com/baldursgate3/mods/522) `Standalone - Pickup and Send Heavy Objects - V3`\
   Dialogue:
 - [Really Shadowheart](https://www.nexusmods.com/baldursgate3/mods/11524)
 - [Astarion Confession Edit 2](https://www.nexusmods.com/baldursgate3/mods/14775)
@@ -338,7 +338,7 @@
 - [Astralities' Hair Color Supplement](https://www.nexusmods.com/baldursgate3/mods/2002)
 - [Astralities' Hair Color Overhaul](https://www.nexusmods.com/baldursgate3/mods/5020)
 - [Astralities' Hair Color Collection](https://www.nexusmods.com/baldursgate3/mods/7852) + `Astralities' Hair Color Compatibility Patch`
-- [Astralities' Glow Eyes](https://www.nexusmods.com/baldursgate3/mods/4964) `Original`\
+- [Astralities' Glow Eyes](https://www.nexusmods.com/baldursgate3/mods/4964) `Astralities' Glow Eyes - Original`\
   + `Unique Tav and KAVT Compatibility Patch`.
 - [Demon Eyes - Eye Color Collection](https://www.nexusmods.com/baldursgate3/mods/4974)
 - [Feywild Eyes - Eye Color Collection](https://www.nexusmods.com/baldursgate3/mods/9097)
@@ -347,8 +347,8 @@
 - [Astralities' Fantasy Skintone Expansion](https://www.nexusmods.com/baldursgate3/mods/2900)
 - [Draconic Scales - Color Expansion](https://www.nexusmods.com/baldursgate3/mods/10686)
 - [VIVIDS - Makeup Lip and Tattoo Color Collection](https://www.nexusmods.com/baldursgate3/mods/5946)
-- [Reza head - for different races and body types](https://www.nexusmods.com/baldursgate3/mods/1384) `Main File`
-- [M Human Head 8 for Body Type 4](https://www.nexusmods.com/baldursgate3/mods/2316) `Main File`
+- [Reza head - for different races and body types](https://www.nexusmods.com/baldursgate3/mods/1384) `Reza Head - Main File`
+- [M Human Head 8 for Body Type 4](https://www.nexusmods.com/baldursgate3/mods/2316) `HUM Head 8 for BT4s - Main File`
 - [Jerinski's Masc Gith Heads](https://www.nexusmods.com/baldursgate3/mods/4648) \
   Main file + `Patch for Unique Tav or Kaz Virtual Tav`.
 - [Bububull's beard pack 01](https://www.nexusmods.com/baldursgate3/mods/6396)
@@ -357,7 +357,7 @@
 - [Hairstyles from the continent](https://www.nexusmods.com/baldursgate3/mods/5579)
 - [hijimare hairs](https://www.nexusmods.com/baldursgate3/mods/13881)
 - [Jerinski's Alt Hairs](https://www.nexusmods.com/baldursgate3/mods/4163)
-- [Myky's Heads](https://www.nexusmods.com/baldursgate3/mods/11274) + `Unique Tav Patch`\
+- [Myky's Heads](https://www.nexusmods.com/baldursgate3/mods/11274) + `Myky's Heads - Unique Tav Patch`\
   Dependencies/Utilities:
 - [Veenab Library](https://www.nexusmods.com/baldursgate3/mods/11461)
 - [Goon's Library - Passives Functions Spells and More](https://www.nexusmods.com/baldursgate3/mods/12834)
@@ -376,14 +376,14 @@
 
 - [Reaction Points on Hotbar](https://www.nexusmods.com/baldursgate3/mods/13455) \
   Environment visuals:
-- [Vivid Landscapes - Water - 2k-4k-Best Performance](https://www.nexusmods.com/baldursgate3/mods/7421) `Water - Best Performance`; `Rough Sea - Best Performance`
+- [Vivid Landscapes - Water - 2k-4k-Best Performance](https://www.nexusmods.com/baldursgate3/mods/7421) `Water - Best Performance`; `Vivid Landscapes - Rough Sea - Best Performance`
 
 ### Updated optional mods: 🔧
 
 - [Absolute Wrath](https://www.nexusmods.com/baldursgate3/mods/5552)
 - [Smart Autosaving](https://www.nexusmods.com/baldursgate3/mods/5899)
 - [Sit This One Out 2](https://www.nexusmods.com/baldursgate3/mods/6183)
-- [Vivid Landscapes - Water - 2k-4k-Best Performance](https://www.nexusmods.com/baldursgate3/mods/7421) `Water 4k`; `Rough Sea 4k`
+- [Vivid Landscapes - Water - 2k-4k-Best Performance](https://www.nexusmods.com/baldursgate3/mods/7421) `Vivid Landscapes - Water 4k`; `Vivid Landscapes - Rough Sea 4k`
 - [Text Chat](https://www.nexusmods.com/baldursgate3/mods/10353)
 - [Carry Weight Increased - Up To Over 9000](https://www.nexusmods.com/baldursgate3/mods/522) `X900 Increase`
 

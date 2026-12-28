@@ -10,7 +10,7 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [Maratini's Compendium of Countenances](https://www.nexusmods.com/baldursgate3/mods/5635) \
   Has a texture conflict with some NPCs, causing the ugly.

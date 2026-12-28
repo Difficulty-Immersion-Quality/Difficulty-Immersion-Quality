@@ -14,7 +14,7 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [P4 Patches](https://www.nexusmods.com/baldursgate3/mods/353) `Patch 6 - Patches for CC Races.lsx`
 - [Lab's Boratory (Misc Mods Collection)](https://www.nexusmods.com/baldursgate3/mods/329) `Wyll's Keyart Armor`
@@ -44,7 +44,7 @@
 - [Wyll Greeting Fix](https://www.nexusmods.com/baldursgate3/mods/12845)
 - [Vampire Lord Astarion - Epilogue Party Affection Dialog](https://www.nexusmods.com/baldursgate3/mods/12475)
 - [Origin Tents](https://www.nexusmods.com/baldursgate3/mods/9996)
-- [Redesigned Tents](https://next.nexusmods.com/profile/AntifaLafel/mods?gameId=3474) \
+- [Redesigned Tents](https://www.nexusmods.com/profile/AntifaLafel/mods?gameId=3474) \
   Wyll\
   Halsin\
   Shadowheart
@@ -97,7 +97,7 @@
 - [Fix Stragglers](https://www.nexusmods.com/baldursgate3/mods/10795)
 - [Auto Send Food To Camp](https://www.nexusmods.com/baldursgate3/mods/6086) \
   Downdated
-- [Redesigned Tents](https://next.nexusmods.com/profile/AntifaLafel/mods?gameId=3474) \
+- [Redesigned Tents](https://www.nexusmods.com/profile/AntifaLafel/mods?gameId=3474) \
   Gale\
   Astarion
 - [Redesigned Camp and new Tav Hut - Act I Wilderness](https://www.nexusmods.com/baldursgate3/mods/12625)
@@ -109,7 +109,7 @@
 - [Jerinski's Heads for the Short Lads](https://www.nexusmods.com/baldursgate3/mods/3695) + `UTAV Patch`
 - [Veils of Faerun](https://www.nexusmods.com/baldursgate3/mods/8629)
 - [Saer's Horns](https://www.nexusmods.com/baldursgate3/mods/1833)
-- [Alternate Horns for Tieflings](https://www.nexusmods.com/baldursgate3/mods/1226) `AIO`
+- [Alternate Horns for Tieflings](https://www.nexusmods.com/baldursgate3/mods/1226) `Alternate Horns for Tieflings AIO`
 - [P4 Patches](https://www.nexusmods.com/baldursgate3/mods/353) `Patch 7 - Patches for CC Races`
 
 ### Updated optional mods: 🔧

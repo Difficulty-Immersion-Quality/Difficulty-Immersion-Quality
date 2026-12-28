@@ -10,7 +10,7 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [Druid Wild Shape Overhaul](https://www.nexusmods.com/baldursgate3/mods/1148) `RitualOnly`
 - [Enemies Enhanced (Honour)](https://www.nexusmods.com/baldursgate3/mods/5553) \

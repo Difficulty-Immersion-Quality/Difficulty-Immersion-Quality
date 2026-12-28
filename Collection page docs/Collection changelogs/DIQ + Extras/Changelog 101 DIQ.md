@@ -10,13 +10,13 @@
 - GET THE NEW CONFIGS!
 - USE MOD UNINSTALLER TO REMOVE ADDITIONAL ENEMIES IF YOU WERE USING IT?\
   PROBABLY BEST TO JUST NOT UPDATE IT TO ENCOUNTERS OVERHAUL (new name) MID-PLAYTHROUGH!
-- [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z) addon collection is now live, with more build options!
-- Check the [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj) to see removed mods.
+- [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z) addon collection is now live, with more build options!
+- Check the [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj) to see removed mods.
 - Giant5E is intentionally not in the load order until the mod is updated.
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [Expansion (with Bladesinger) Level 13-20 (Configurable)](https://www.nexusmods.com/baldursgate3/mods/279) `Bladesinger Only`
 - [Cleric Subclasses - Release](https://www.nexusmods.com/baldursgate3/mods/432) `Blessed Strikes Addon`
@@ -38,7 +38,7 @@
 
 # Moved 📨
 
-### Moved to [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z): 🧙🏻‍♂️
+### Moved to [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z): 🧙🏻‍♂️
 
 - [Mystic Class](https://www.nexusmods.com/baldursgate3/mods/2786)
 - [Valdacil's Spell Adjustments (Vanilla and 5E Spells)](https://www.nexusmods.com/baldursgate3/mods/4426) `VSA (Patch) - Mystic`

@@ -6,7 +6,7 @@
 
 [Discord](https://discord.com/invite/baldursgoonsacks)
 
-- Some mods moved to [The DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog).
+- Some mods moved to [The DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog).
 - Loot highlighting is now a toggle.
 - Dodge may not be on your hotbar when you load in, check your spellbook.
 - Remove [Extra Attack Compatibility (EAC)](https://www.nexusmods.com/baldursgate3/mods/1981) if you are having issues with extra attacks triggering. I'll be uploading a fixed version for next revision.
@@ -15,7 +15,7 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [Modular Highlight Tooltip](https://www.nexusmods.com/baldursgate3/mods/1373) \
   It's no longer needed with the introduction of [Improved World Tooltips](https://www.nexusmods.com/baldursgate3/mods/5342) in the main collection.
@@ -83,5 +83,5 @@
 - [HGY Heads](https://www.nexusmods.com/baldursgate3/mods/4895)
 - [New Character Creation Presets WIP](https://www.nexusmods.com/baldursgate3/mods/205)
 - [Scantily Camp Outfit](https://www.nexusmods.com/baldursgate3/mods/2617)
-- [Better Character and Party Panels](https://www.nexusmods.com/baldursgate3/mods/1580) `16x9 4 chars 5x10 inventory`
+- [Better Character and Party Panels](https://www.nexusmods.com/baldursgate3/mods/1580) `BCPP 16x9 4 chars 5x10 inventory`
 - [Em's Custom Hair Pack 1](https://www.nexusmods.com/baldursgate3/mods/5099)

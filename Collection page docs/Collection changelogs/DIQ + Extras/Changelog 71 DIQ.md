@@ -58,7 +58,7 @@
 - [Dr. Kekyll's Grappling Framework](https://www.nexusmods.com/baldursgate3/mods/3382)
 - [Lydia's Heads](https://www.nexusmods.com/baldursgate3/mods/5706)
 - [Improved World Tooltips](https://www.nexusmods.com/baldursgate3/mods/5342)
-- [Patches for CC Mods](https://www.nexusmods.com/baldursgate3/mods/353) `CC Races`; `VFX Heads`
+- [Patches for CC Mods](https://www.nexusmods.com/baldursgate3/mods/353) `Patch 7 or 8 - Patches for CC Races`; `VFX Heads`
 - [Tasha's Cauldron of Hairstyles](https://www.nexusmods.com/baldursgate3/mods/5549)
 - [Better Tooltips](https://www.nexusmods.com/baldursgate3/mods/6324)
 - [Sit This One Out 2](https://www.nexusmods.com/baldursgate3/mods/6183) \

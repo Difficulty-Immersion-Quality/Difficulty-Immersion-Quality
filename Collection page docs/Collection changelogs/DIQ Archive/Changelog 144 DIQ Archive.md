@@ -1,4 +1,4 @@
-# Patch #8/Hotfix #35 - 🔥[Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Revision 144.
+# Patch #8/Hotfix #35 - 🔥[Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Revision 144.
 
 ***
 
@@ -6,7 +6,7 @@
 
 ***
 
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog): 🗑
+### Moved to [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog): 🗑
 
 - [Green Knight Fighter Subclass](https://www.nexusmods.com/baldursgate3/mods/10211)\
   No 13+ progressions.
@@ -24,7 +24,7 @@
 - [Piercing Improvement - Physics](https://www.nexusmods.com/baldursgate3/mods/6705) `Piercings with physics - Overrides vanilla`; `Piercing sets - Barbarian`; `Piercing sets - Crimsonhilt Dirks`; `Piercing sets - Orpheus`; `Piercing sets - Silvergold Gala`.\
   With the nature of the Gale file's crashes not being certain I am taking the cautious approach in removing all similar piercing physics; yes I know, it's lame.
 
-### Moved to [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog) from [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 🗑
+### Moved to [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog) from [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg): 🗑
 
 - [Physics Hair Pack](https://www.nexusmods.com/baldursgate3/mods/13616) \
   Issues with transparency.

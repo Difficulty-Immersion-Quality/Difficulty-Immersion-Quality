@@ -15,7 +15,7 @@ This update should fix reproducible crashes, which quite a number of users have 
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 Respec out of the following 3 classes prior to updating.
 
@@ -51,7 +51,7 @@ Respec out of the following 3 classes prior to updating.
 - [Shivero's Icon Library](https://www.nexusmods.com/baldursgate3/mods/4745)
 - [Advanced Character Sheet (ACS)](https://www.nexusmods.com/baldursgate3/mods/6458)
 - [Appearance Edit Enhanced](https://www.nexusmods.com/baldursgate3/mods/899)
-- [Patches for CC Mods (Races Hairs Heads Cosmetic and such)](https://www.nexusmods.com/baldursgate3/mods/353) `CC Races`; `Half Tief Modded Races Tail Patch`
+- [Patches for CC Mods (Races Hairs Heads Cosmetic and such)](https://www.nexusmods.com/baldursgate3/mods/353) `Patch 7 or 8 - Patches for CC Races`; `Half Tief Modded Races Tail Patch`
 - [LVNDR's makeup and tattoo colours](https://www.nexusmods.com/baldursgate3/mods/5292)
 - [Zip's Heads](https://www.nexusmods.com/baldursgate3/mods/5357)
 - [Kylin's Heads](https://www.nexusmods.com/baldursgate3/mods/6148)

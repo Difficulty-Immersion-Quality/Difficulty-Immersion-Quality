@@ -4,14 +4,14 @@
 
 ***
 
-- [Vanguard Class](https://www.nexusmods.com/baldursgate3/mods/3686) has been removed as it's prone to many conflicts. View the [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj) for other removed mods.
+- [Vanguard Class](https://www.nexusmods.com/baldursgate3/mods/3686) has been removed as it's prone to many conflicts. View the [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj) for other removed mods.
 - [Better Hotbar 2](https://www.nexusmods.com/baldursgate3/mods/2417) updated to its beta version, you need to initiate the bars for each character.![](https://i.imgur.com/PcrPfzg.gif)
 - [Plus UI](https://www.nexusmods.com/baldursgate3/mods/4273) moved to optional mods as it currently has a couple of conflicts. CC clothing toggle and choosing Arcane Archer.
 - I **HIGHLY RECOMMEND** RESPECCING CHARACTERS MAKING USE OF THE FOLLOWING CLASS/SPELL MODS TO LEVEL 1 BARB/FIGHTER/ROGUE **PRIOR TO UPDATING**! (Or don't, _sometimes_ it's fine.)
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [Vanguard Class](https://www.nexusmods.com/baldursgate3/mods/3686) + `Charisma Variant`
 - [Critical Miss Has Consequences](https://www.nexusmods.com/baldursgate3/mods/1883)
@@ -71,7 +71,7 @@
 - [Gothyanki Gear](https://www.nexusmods.com/baldursgate3/mods/5485) `Unarmored Patch`
 - [Modular Equipment](https://www.nexusmods.com/baldursgate3/mods/443)
 - [ImprovedUI ReleaseReady](https://www.nexusmods.com/baldursgate3/mods/366) `Assets`
-- [Patches for CC Mods](https://www.nexusmods.com/baldursgate3/mods/353) `CC Races`
+- [Patches for CC Mods](https://www.nexusmods.com/baldursgate3/mods/353) `Patch 7 or 8 - Patches for CC Races`
 - [Scantily Camp Outfit](https://www.nexusmods.com/baldursgate3/mods/2617)
 - [Universal Armour Fixer](https://www.nexusmods.com/baldursgate3/mods/2092)
 - [Draconic Dyes](https://www.nexusmods.com/baldursgate3/mods/5061)

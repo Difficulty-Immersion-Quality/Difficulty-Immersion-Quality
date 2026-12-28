@@ -14,7 +14,7 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [Scribe - Mouseover Inspector](https://www.nexusmods.com/baldursgate3/mods/9200) \
   I'll add it back when SE v21 is the public release, y'all don't need it.

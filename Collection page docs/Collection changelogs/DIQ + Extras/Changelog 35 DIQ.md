@@ -9,7 +9,7 @@
 \
 **Note:** As a precaution I advise respeccing your character(s) to another class whenever your class/subclass gets an update; then redoing your build after updating. Alternatively, you can just update, and if you have issues try respeccing and/or reverting to previous mod version/revision. (This is a case by case basis, read the individual mod instructions, follow the precaution, or wing it?)\
 \
-[Alternate Monk - Complete Monk Class and Subclasses Rework](https://www.nexusmods.com/baldursgate3/mods/2266) introduces a very specific avoidable crash, it will be listed under [Known Issues](https://next.nexusmods.com/baldursgate3/collections/pns4qv/revisions/35?tab=about). I was skeptical of including this mod because of it, but it's benign so long as you know about it.\
+[Alternate Monk - Complete Monk Class and Subclasses Rework](https://www.nexusmods.com/baldursgate3/mods/2266) introduces a very specific avoidable crash, it will be listed under [Known Issues](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv/revisions/35?tab=about). I was skeptical of including this mod because of it, but it's benign so long as you know about it.\
 \
 "When levelling up or respeccing as a Monk there will be a script running. [_"When you level up a 2-minute timer is started, then the passive techniques chosen are assigned to you. If this fails for any reason you can add them by initiating a pickpocket with anyone (such as Withers)"_](https://www.nexusmods.com/baldursgate3/mods/2266) Interrupting that process, e.g. alt-tabbing can cause the game to crash. After levelling/respeccing your Monk, just initiate a pickpocket so the script finishes."
 

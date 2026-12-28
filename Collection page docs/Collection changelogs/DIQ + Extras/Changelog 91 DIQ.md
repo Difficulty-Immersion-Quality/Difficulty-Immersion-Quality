@@ -6,11 +6,11 @@
 
 **❗️WARNING: PLEASE read the entire changelog.❗**
 
-> If you have an existing playthrough, and had previously installed mods moved to the [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) collection you will need to keep them, or, install this addon collection.
+> If you have an existing playthrough, and had previously installed mods moved to the [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) collection you will need to keep them, or, install this addon collection.
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [JWL Crafting Framework](https://www.nexusmods.com/baldursgate3/mods/1624) `Tutorial Chest Injector`
 - [❗️Illithid Powers Overhaul 2](https://www.nexusmods.com/baldursgate3/mods/5105) \
@@ -22,7 +22,7 @@
 
 # Moved 📨
 
-### Moved to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
+### Moved to [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg): 👔
 
 - [❗️Basket Full of Equipment. NSFW version](https://www.nexusmods.com/baldursgate3/mods/97)
 - [Basket Equipment to Camp Clothing](https://www.nexusmods.com/baldursgate3/mods/744)
@@ -75,7 +75,7 @@
 - [Unofficial Bug Fixer](https://www.nexusmods.com/baldursgate3/mods/5595)
 - [Automatically Hide Summons](https://www.nexusmods.com/baldursgate3/mods/5788)
 - [Oath Framework](https://www.nexusmods.com/baldursgate3/mods/6493)
-- [Patches for CC Mods (Races Hairs Heads Cosmetic and such)](https://www.nexusmods.com/baldursgate3/mods/353) `CC Races`; `VFX Heads`
+- [Patches for CC Mods (Races Hairs Heads Cosmetic and such)](https://www.nexusmods.com/baldursgate3/mods/353) `Patch 7 or 8 - Patches for CC Races`; `VFX Heads`
 - [Better Inventory UI](https://www.nexusmods.com/baldursgate3/mods/4597)
 - [Better Tooltips](https://www.nexusmods.com/baldursgate3/mods/6324)
 - [Customized Subclass Icons](https://www.nexusmods.com/baldursgate3/mods/8807)

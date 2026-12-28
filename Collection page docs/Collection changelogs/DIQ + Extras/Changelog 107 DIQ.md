@@ -11,9 +11,9 @@
 
 **PATCH 7 TEST BUILD RELEASED! STAY ON PATCH 6/HOTFIX 25 IF YOU DON'T WISH TO BE A GUINEA PIG! Instructions below:**
 
-**- REVISION 107 OF **[**Difficulty, Immersion, Quality**](https://next.nexusmods.com/baldursgate3/collections/pns4qv)** IS THE LAST REVISION FOR PATCH 6/HOTFIX 25!**\
-**- REVISION 26 OF **[**DIQ Extras**](https://next.nexusmods.com/baldursgate3/collections/k3zucg)** IS THE LAST REVISION FOR PATCH 6/HOTFIX 25!**\
-**- REVISION 7 OF **[**DIQ Expanded**](https://next.nexusmods.com/baldursgate3/collections/y0iw7z)** IS THE LAST REVISION FOR PATCH 6/HOTFIX 25!**
+**- REVISION 107 OF **[**Difficulty, Immersion, Quality**](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv)** IS THE LAST REVISION FOR PATCH 6/HOTFIX 25!**\
+**- REVISION 26 OF **[**DIQ Extras**](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg)** IS THE LAST REVISION FOR PATCH 6/HOTFIX 25!**\
+**- REVISION 7 OF **[**DIQ Expanded**](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z)** IS THE LAST REVISION FOR PATCH 6/HOTFIX 25!**
 
 **- STAY ON PATCH 6/HOTFIX 25! It's easily done through Steam betas**\
 **- STAY ON **[**BG3MM**](https://github.com/LaughingLeader/BG3ModManager)** Release **[**1.0.10.0**](https://github.com/LaughingLeader/BG3ModManager/releases/tag/1.0.10.0)**! NOT 1.0.11.0 +**\
@@ -24,7 +24,7 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [Automatic Inventory Manager](https://www.nexusmods.com/baldursgate3/mods/6163) \
   I can't put test mods in optional people don't read.
@@ -33,7 +33,7 @@
 
 # Moved 📨
 
-### Moved to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
+### Moved to [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg): 👔
 
 - [Solar - Body 2 Male Head Preset](https://www.nexusmods.com/baldursgate3/mods/4442)
 
@@ -70,4 +70,4 @@
 ### Updated optional mods: 🔧
 
 - [Configurable movement speed - MCM compatible](https://www.nexusmods.com/baldursgate3/mods/2861)
-- [Vivid Landscapes - Fire and Ashes](https://www.nexusmods.com/baldursgate3/mods/11520) `4k`
+- [Vivid Landscapes - Fire and Ashes](https://www.nexusmods.com/baldursgate3/mods/11520) `Vivid Landscapes - Fire and Ashes 4k`

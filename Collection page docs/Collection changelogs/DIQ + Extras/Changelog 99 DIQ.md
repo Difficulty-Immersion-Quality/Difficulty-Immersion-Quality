@@ -14,7 +14,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [Modesty Leaf Underwear Two - New and Improved](https://www.nexusmods.com/baldursgate3/mods/7136)
 - [Chronurgy and Graviturgy Wizard 5e Spells Compatibility Patch](https://www.nexusmods.com/baldursgate3/mods/3547)
@@ -37,7 +37,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 - [Psionics - Wizard Subclass](https://www.nexusmods.com/baldursgate3/mods/10014)
 - [Blackguard](https://www.nexusmods.com/baldursgate3/mods/6612)
 - [Unholy Smite](https://www.nexusmods.com/baldursgate3/mods/7609) `Oathbreaker`; `Blackguard`
-- [RandoRuda's Repertoire of Random Requests](https://www.nexusmods.com/baldursgate3/mods/5862) `Circle Shepherd Spells for others`
+- [RandoRuda's Repertoire of Random Requests](https://www.nexusmods.com/baldursgate3/mods/5862) `Spell List - Circle Shepherd Spells for others`
 - [Secret Scrolls for 5e Spells](https://www.nexusmods.com/baldursgate3/mods/2145) `5eSpells-Unlocked`
 - [Secret Scrolls](https://www.nexusmods.com/baldursgate3/mods/416) `Reactions`
 - [Elven Weaponry - Paladin](https://www.nexusmods.com/baldursgate3/mods/10253)
@@ -55,8 +55,8 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 - [EasyCheat with in-game UI (MCM)(SE)](https://www.nexusmods.com/baldursgate3/mods/9827)
 - [Text Chat](https://www.nexusmods.com/baldursgate3/mods/10353) \
   for multiplayer.
-- [Vivid Landscapes - Water](https://www.nexusmods.com/baldursgate3/mods/7421) `4k`; `4k Rough Sea`
-- [Vivid Landscapes - Roads](https://www.nexusmods.com/baldursgate3/mods/6844) `4k`
+- [Vivid Landscapes - Water](https://www.nexusmods.com/baldursgate3/mods/7421) `Vivid Landscapes - Water 4k`; `Vivid Landscapes - Rough Sea 4k`
+- [Vivid Landscapes - Roads](https://www.nexusmods.com/baldursgate3/mods/6844) `Vivid Landscapes - Roads - 4k`
 - [Vivid Landscapes - HD Ground and Terrain Textures](https://www.nexusmods.com/baldursgate3/mods/6473) `2k`
 
 ***
@@ -75,7 +75,7 @@ You will likely need to use [Mod Uninstaller](https://www.nexusmods.com/baldursg
 - [Valkrana's Spellbook](https://www.nexusmods.com/baldursgate3/mods/1258)
 - [Valkrana's Skeleton Crew](https://www.nexusmods.com/baldursgate3/mods/4496)
 - [Hexcraft - Wizard Subclass](https://www.nexusmods.com/baldursgate3/mods/10196)
-- [RandoRuda's Repertoire of Random Requests](https://www.nexusmods.com/baldursgate3/mods/5862) `Tasha's Mind Whip for Warlocks`
+- [RandoRuda's Repertoire of Random Requests](https://www.nexusmods.com/baldursgate3/mods/5862) `Spell List - Tasha's Mind Whip for Warlocks`
 
 ### Other mods:🔍
 

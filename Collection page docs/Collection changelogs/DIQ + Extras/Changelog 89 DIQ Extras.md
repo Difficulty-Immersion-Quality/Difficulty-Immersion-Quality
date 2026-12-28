@@ -1,4 +1,4 @@
-# Patch #6/Hotfix #25 - 🔥[Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Revision 89.
+# Patch #6/Hotfix #25 - 🔥[Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Revision 89.
 
 ### ✅Don't forget to endorse and upvote the collection if you enjoy it! 😘 You can support continued development via my [Ko-fi](https://ko-fi.com/baldursgoonsack)!💖
 
@@ -13,7 +13,7 @@
 
 ***
 
-### Moved from [DIQ](https://next.nexusmods.com/baldursgate3/collections/pns4qv) to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg): 👔
+### Moved from [DIQ](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) to [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg): 👔
 
 - [Vanilla (and NPCs) Hair Mixer](https://www.nexusmods.com/baldursgate3/mods/5027) `Vanilla Hair Mixer (No Beards for Elves)`; `NPC Hair Mixer (No Beards for Elves)`
 - [Silver's Hair Mixer](https://www.nexusmods.com/baldursgate3/mods/7731)
@@ -49,7 +49,7 @@
 
 ### Added: 💯
 
-- [Blossom's Shunned and Forgotten Collection](https://www.nexusmods.com/baldursgate3/mods/8880) `NSFW Variants`
+- [Blossom's Shunned and Forgotten Collection](https://www.nexusmods.com/baldursgate3/mods/8880) `Blossom's Shunned and Forgotten Collection - NSFW Variants`
 - [Engravings hair](https://www.nexusmods.com/baldursgate3/mods/8933)
 - [Witcher Outfits - Dettlaff](https://www.nexusmods.com/baldursgate3/mods/8956)
 - [Meet Mythral (male gith head)](https://www.nexusmods.com/baldursgate3/mods/9023)

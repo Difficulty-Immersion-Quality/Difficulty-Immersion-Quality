@@ -10,7 +10,7 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 - [The Formless Mother - Warlock Subclass](https://www.nexusmods.com/baldursgate3/mods/2856) \
   This subclass needs some work, some spells don't scale properly and there's no 5E spells support. **YOU HAVE TO RESPEC OUT OF THIS CLASS PRIOR TO UPDATING!**
@@ -56,5 +56,5 @@
 - [Scantily Camp Outfit](https://www.nexusmods.com/baldursgate3/mods/2617)
 - [M Half Elf Head E Preset for Other Races](https://www.nexusmods.com/baldursgate3/mods/287)
 - [Tav's Hair Salon](https://www.nexusmods.com/baldursgate3/mods/213)
-- [Gale's Wizardly Updo](https://www.nexusmods.com/baldursgate3/mods/3546) `Tav Edition`
+- [Gale's Wizardly Updo](https://www.nexusmods.com/baldursgate3/mods/3546) `Gale's Wizardly Updo - Tav Edition`
 - [Vivid Landscapes - Water - 2k-4k-Best Performance](https://www.nexusmods.com/baldursgate3/mods/7421)

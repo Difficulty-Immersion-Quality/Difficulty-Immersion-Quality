@@ -16,7 +16,7 @@
 
 ***
 
-# Removed ([DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
+# Removed ([DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj?tab=changelog)) 🗑
 
 ### Spells:✨
 
@@ -131,7 +131,7 @@
 - [Awakened Spear of Selune](https://www.nexusmods.com/baldursgate3/mods/13832) (1.3 → 1.4)
 - [JWL Discordant Instruments for Patch 7](https://www.nexusmods.com/baldursgate3/mods/17536) (1.4 → 1.5)
 - [Ciri's Clothes](https://www.nexusmods.com/baldursgate3/mods/519) (1.1.8 → 1.1.9) \
-  Should move this to [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg).
+  Should move this to [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg).
 
 ### Dialogue and cutscenes:🤗
 
