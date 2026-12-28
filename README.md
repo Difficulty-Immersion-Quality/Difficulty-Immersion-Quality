@@ -80,7 +80,7 @@ ___
 
 > You can view the [DIQ Github Planning Board](https://github.com/orgs/Difficulty-Immersion-Quality/projects/7/views/1) for a better idea of what's in development!
 
-> [Discord](https://discord.gg/baldursgoonsacks) is the best place to talk to me, report bugs, ask questions, etc. I will respond to [Comments](https://next.nexusmods.com/baldursgate3/collections/pns4qv?tab=comments), but it's not very ideal for a fruitful exchange. It's the best place to receive the latest important information about the collection and much more, if you're actively playing the collection I highly advise joining, at least for the duration of your playthrough.
+> [Discord](https://discord.gg/baldursgoonsacks) is the best place to talk to me, report bugs, ask questions, etc. I will respond to [Comments](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv?tab=comments), but it's not very ideal for a fruitful exchange. It's the best place to receive the latest important information about the collection and much more, if you're actively playing the collection I highly advise joining, at least for the duration of your playthrough.
 
 ___
 
@@ -94,18 +94,18 @@ ___
 ___
  # :game_die: Baldur's Gate 3 :game_die:
 ___
-:fire: [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv):fire: <br>
+:fire: [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv):fire: <br>
 My primary collection, a full overhaul of Baldur's Gate 3.
 <br>
 <br>
-:white_check_mark: [BG3 Essentials](https://next.nexusmods.com/baldursgate3/collections/1asizr) :white_check_mark: <br> A basic collection comprised of the building blocks for most mod lists.
+:white_check_mark: [BG3 Essentials](https://www.nexusmods.com/games/baldursgate3/collections/1asizr) :white_check_mark: <br> A basic collection comprised of the building blocks for most mod lists.
 <br>
 <br>
-:notebook:[BG3 Essentials](https://next.nexusmods.com/baldursgate3/collections/1asizr) is a standalone collection, the mods are already included in [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv). :notebook:
+:notebook:[BG3 Essentials](https://www.nexusmods.com/games/baldursgate3/collections/1asizr) is a standalone collection, the mods are already included in [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv). :notebook:
 ___ 
-### :fire: :100: <u> Supported [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Addons <u> :100: :fire:
+### :fire: :100: <u> Supported [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Addons <u> :100: :fire:
 ___
-:sparkles: [DIQ Extras](https://next.nexusmods.com/baldursgate3/collections/k3zucg) :sparkles:
+:sparkles: [DIQ Extras](https://www.nexusmods.com/games/baldursgate3/collections/k3zucg) :sparkles:
 <br>
 A supplemental collection focused on adding more customisation options.
 <br>
@@ -114,16 +114,16 @@ A supplemental collection focused on adding more customisation options.
 <br>
 A supplemental collection focused on adding _adult activities_.
 ___
-### :x: Unsupported [Difficulty, Immersion, Quality](https://next.nexusmods.com/baldursgate3/collections/pns4qv) Addons - Discontinued as of Revision 138 :x:
+### :x: Unsupported [Difficulty, Immersion, Quality](https://www.nexusmods.com/games/baldursgate3/collections/pns4qv) Addons - Discontinued as of Revision 138 :x:
 
-:rocket: [DIQ Expanded](https://next.nexusmods.com/baldursgate3/collections/y0iw7z) :rocket: <br>
+:rocket: [DIQ Expanded](https://www.nexusmods.com/games/baldursgate3/collections/y0iw7z) :rocket: <br>
 A supplemental collection focused on adding further build options.
 
-:shield: [DIQ Armoury](https://next.nexusmods.com/baldursgate3/collections/y7cdjf) :shield: <br>
+:shield: [DIQ Armoury](https://www.nexusmods.com/games/baldursgate3/collections/y7cdjf) :shield: <br>
 A supplemental collection focused on adding more equipment.
 ___
 ## :file_cabinet: Miscellaneous :file_cabinet:
-:package: [DIQ Archive](https://next.nexusmods.com/baldursgate3/collections/yif5lj) :package: <br>
+:package: [DIQ Archive](https://www.nexusmods.com/games/baldursgate3/collections/yif5lj) :package: <br>
 Where I lay mods to rest after removal from the other collections. <br>:notebook: Not for general use. :notebook: <br>
 
 :test_tube: [Goon Test Cave](https://www.nexusmods.com/games/baldursgate3/collections/x7rwye) :test_tube: <br>
